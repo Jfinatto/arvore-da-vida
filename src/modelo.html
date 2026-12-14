@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Árvore da vida</title>
+<meta name="claude:search" content="Guia interativo em português de toda a vida da Terra, organizado como um menu que desce da biosfera aos domínios, reinos, filos, classes, ordens e famílias. Cada grupo aparece numa linha grande com uma silhueta e uma breve descrição; no último nível aparecem as espécies e tipos. Tem busca por nome popular ou científico e inclui animais, plantas, fungos, protistas, bactérias, arqueias, dinossauros e vírus, como uma enciclopédia ou chave de classificação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1613);--ink:light-dark(#14201b,#e6efe9);--mut:light-dark(#56645d,#9aaaa1);
+--line:light-dark(#dde4e0,#25342e);--hd:light-dark(#0d3b2c,#0a281e);--acc:#f2c14e;
+--an:light-dark(#c4461f,#ff8a63);--pl:light-dark(#217a45,#5fcf85);--fu:light-dark(#93600f,#e3ae55);
+--pr:light-dark(#0e7686,#4cc6d6);--ba:light-dark(#434cb6,#9aa1ff);--ar:light-dark(#a82d63,#ef79ad);
+--vi:light-dark(#5b6064,#a7abaf);--eu:light-dark(#0d5a40,#6fd3a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1080px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+header{background:var(--hd);color:#e9f5ee}
+header .in{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+header a{color:inherit;text-decoration:none}
+h1{font:600 clamp(28px,3.4vw,36px)/1.05 Fraunces,Georgia,serif;margin:0}
+header p{margin:2px 0 0;font-size:14px;opacity:.8}
+.sr{position:relative;flex:1 1 280px;max-width:440px}
+#q{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:10px;border:2px solid transparent;background:#fff;color:#14201b}
+#q:focus{outline:none;border-color:var(--acc)}
+#res{position:absolute;z-index:5;top:calc(100% + 6px);left:0;right:0;margin:0;padding:6px;list-style:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px #0005;max-height:60vh;overflow:auto}
+#res:empty{display:none}
+#res button{all:unset;box-sizing:border-box;display:block;width:100%;padding:8px 10px;border-radius:7px;cursor:pointer}
+#res button:hover,#res button.on{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+#res b{font-weight:600}#res i{color:var(--mut);font-size:14px}#res small{display:block;color:var(--mut);font-size:13px}
+.hero{background:var(--kd);color:#fff;--ib:var(--kd)}
+.hero .in{padding-top:clamp(18px,3vw,34px);padding-bottom:clamp(22px,3.5vw,40px)}
+.crumbs{display:flex;flex-wrap:wrap;gap:2px 6px;font-size:14px;align-items:center;margin-bottom:16px}
+.crumbs a{color:#ffffffc8;text-decoration:underline;text-decoration-color:#ffffff55;text-underline-offset:3px}
+.crumbs a:hover{color:#fff}.crumbs span{color:#ffffff80}
+.top{display:grid;grid-template-columns:clamp(100px,17vw,190px) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center}
+.big{width:100%;aspect-ratio:1;border-radius:50%;background:#ffffff1c;display:grid;place-items:center;color:#fff}
+.big svg,.big .pp{width:76%;height:76%}
+.cr{margin:8px 0 0;font-size:13px;opacity:.75;text-align:center}
+.rk{margin:0;font-size:14px;font-weight:600;opacity:.85}
+.hero h2{font:600 clamp(36px,5.4vw,58px)/1.02 Fraunces,Georgia,serif;margin:4px 0 4px}
+.hero .sci{margin:0;font-style:italic;opacity:.85;font-size:18px}
+.hero .ds{margin:12px 0 0;font-size:clamp(16px,1.7vw,18px);max-width:62ch}
+.st{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:16px}
+.st div{font-size:14px;opacity:.9;line-height:1.25}
+.st b{display:block;font:600 28px/1.1 Fraunces,Georgia,serif}
+.list{padding-top:10px;padding-bottom:40px}
+.lh{font-size:15px;color:var(--mut);font-weight:600;margin:22px 0 6px}
+.row{display:grid;grid-template-columns:clamp(64px,9vw,96px) minmax(0,1fr) auto;gap:clamp(12px,2.4vw,26px);align-items:center;padding:16px 10px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;border-radius:12px;--ib:var(--tn);animation:up .35s both}
+.row:hover{background:color-mix(in srgb,var(--k) 7%,transparent)}
+.row:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ic{aspect-ratio:1;border-radius:50%;background:var(--tn);display:grid;place-items:center;color:var(--k)}
+.ic svg,.ic .pp{width:78%;height:78%}
+.pp{display:block;aspect-ratio:1;background:currentColor;-webkit-mask-image:url(silhuetas.png);mask-image:url(silhuetas.png);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.row h3{font:600 clamp(23px,3vw,32px)/1.1 Fraunces,Georgia,serif;margin:0}
+.row .sci{margin:2px 0 0;font-style:italic;color:var(--mut);font-size:15px}
+.row .ds{margin:6px 0 0;font-size:16px;color:var(--ink);opacity:.88;max-width:70ch}
+.go{display:flex;align-items:center;gap:10px;color:var(--k);font-weight:700;font-size:14px;white-space:nowrap}
+.go span{font-size:34px;line-height:1;font-weight:400}
+.lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px;margin-top:6px}
+.lf{display:flex;gap:12px;align-items:center;padding:10px 14px 10px 10px;border:1px solid var(--line);border-radius:12px;animation:up .35s both;--ib:var(--tn)}
+.lf .ic{width:44px;flex:none}
+.lf b{display:block;font-size:17px;font-weight:600;line-height:1.25}
+.lf i{display:block;color:var(--mut);font-size:14px}
+.lf.hl{border-color:var(--k);box-shadow:0 0 0 3px color-mix(in srgb,var(--k) 30%,transparent)}
+.empty{margin:18px 0 0;padding:18px;border:1px dashed var(--line);border-radius:12px;color:var(--mut)}
+.foot{font-size:13px;color:var(--mut);margin-top:34px}
+.foot a{color:inherit}
+.an{--k:var(--an);--kd:#b4421f}.pl{--k:var(--pl);--kd:#1f6b3e}.fu{--k:var(--fu);--kd:#87570e}.pr{--k:var(--pr);--kd:#0c6675}
+.ba{--k:var(--ba);--kd:#3b43a3}.ar{--k:var(--ar);--kd:#962858}.vi{--k:var(--vi);--kd:#4f5458}.eu{--k:var(--eu);--kd:#0d4a35}
+.an,.pl,.fu,.pr,.ba,.ar,.vi,.eu{--tn:color-mix(in srgb,var(--k) 15%,var(--bg))}
+.ico{fill:currentColor}.ico .h{fill:var(--ib)}.ico .hs{stroke:var(--ib)}.ico .o{stroke:var(--ib);stroke-width:2.5}.ico .l{opacity:.38}.ico .hl{fill:var(--ib);opacity:.55}
+@keyframes up{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){.row,.lf{animation:none}}
+@media(max-width:600px){header p{display:none}.go b{display:none}.row{padding:12px 4px}.row .ds{font-size:15px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="in">
+  <div>
+   <h1><a href="#">Árvore da vida</a></h1>
+   <p id="sub">Toda a vida da Terra, grupo por grupo.</p>
+  </div>
+  <div class="sr">
+   <label for="q" style="position:absolute;left:-9999px">Buscar</label>
+   <input id="q" type="search" placeholder="Buscar: perereca, Panthera, cogumelo…" autocomplete="off">
+   <ul id="res"></ul>
+  </div>
+ </div>
+</header>
+<main id="app"><div class="in"><p>Carregando…</p></div></main>
+
+<script type="text/plain" id="data">
+@@DATA@@
+</script>
+
+<script>
+{
+const IMG={};/*IMG*/
+const RANK={b:'Biosfera',d:'Domínio',r:'Reino',f:'Filo',c:'Classe',o:'Ordem',a:'Família',x:'Grupo',e:'Tipo'};
+const LIN={'Animais':'an','Plantas':'pl','Fungos':'fu','Protistas':'pr','Bactérias':'ba','Arqueias':'ar','Vírus':'vi'};
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n.toLocaleString('pt-BR');
+@@ICONS@@
+const icon=k=>`<svg class="ico" viewBox="0 0 100 100" aria-hidden="true">${IC[k]||IC.cell}</svg>`;
+const pic=o=>{const m=o.im;if(!m)return icon(o.i);const x=m[0]%SPR.c/(SPR.c-1)*100,y=Math.floor(m[0]/SPR.c)/(SPR.r-1)*100;return `<span class="pp" role="img" aria-label="Silhueta: ${esc(o.n)}" style="-webkit-mask-position:${x}% ${y}%;mask-position:${x}% ${y}%;-webkit-mask-size:${SPR.c*100}% ${SPR.r*100}%;mask-size:${SPR.c*100}% ${SPR.r*100}%"></span>`};
+
+const top={n:'Biosfera',s:'Toda a vida na Terra',r:'b',t:'A biosfera reúne todos os seres vivos do planeta. A vida se divide em três grandes domínios: bactérias, arqueias e eucariontes. Os vírus aparecem à parte.',i:'bio',c:[],p:null};
+const st=[{o:top,d:-1}];
+for(const l of document.getElementById('data').textContent.split('\n')){
+ if(!l.trim())continue;
+ const d=l.search(/\S/),t=l.trim();
+ const [n,s='',ds='',ic='']=t.slice(2).split('|').map(x=>x.trim());
+ while(st[st.length-1].d>=d)st.pop();
+ const par=st[st.length-1].o;
+ const o={n,s,r:t[0],t:ds,i:ic||par.i,c:[],p:par};
+ par.c.push(o);st.push({o,d});
+}
+const all=[],slugs=new Map();
+const sl=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+(function walk(o){
+ all.push(o);
+ let p=o;while(p&&!LIN[p.n])p=p.p;o.lin=p?LIN[p.n]:'eu';
+ o.grp=o.c.length>0||o.r!=='e';
+ if(o.p){let k=sl(o.n);if(slugs.has(k))k=sl(o.n+'-'+o.p.n);while(slugs.has(k))k+='-2';o.id=k;slugs.set(k,o)}else{o.id='';slugs.set('',o)}
+ o.im=IMG[o.id]||(!o.grp&&o.p?o.p.im:null);
+ o.key=norm(o.n+' '+o.s);
+ o.c.forEach(walk);
+ o.nl=o.c.reduce((a,c)=>a+(c.c.length?c.nl:(c.grp?0:1)),0);
+ o.ng=o.c.reduce((a,c)=>a+(c.grp?1+c.ng:c.ng),0);
+})(top);
+const nT=all.filter(o=>!o.grp).length,nG=all.filter(o=>o.grp).length-1;
+document.getElementById('sub').textContent=`${fmt(nG)} grupos e ${fmt(nT)} espécies e tipos, da biosfera ao detalhe.`;
+
+const app=document.getElementById('app');
+let hl=null;
+function path(o){const a=[];let p=o.p;while(p){a.unshift(p);p=p.p}return a}
+function render(o){
+ const g=o.c.filter(c=>c.grp),lv=o.c.filter(c=>!c.grp),pa=path(o);
+ const crumbs=pa.length?`<nav class="crumbs" aria-label="Caminho">${pa.map(p=>`<a href="#${p.id}">${esc(p.n)}</a><span>›</span>`).join('')}<span style="color:#fff">${esc(o.n)}</span></nav>`:'';
+ const stats=[o.ng?`<div><b>${fmt(o.ng)}</b>grupos abaixo</div>`:'',o.nl?`<div><b>${fmt(o.nl)}</b>espécies e tipos</div>`:''].join('');
+ const cr=o.im?`<p class="cr">Silhueta: ${esc(o.im[1])} · ${esc(o.im[2])}</p>`:'';
+ let h=`<section class="hero ${o.lin}"><div class="in">${crumbs}
+  <div class="top"><div><div class="big">${pic(o)}</div>${cr}</div><div>
+   <p class="rk">${esc(RANK[o.r]||'Grupo')}</p><h2>${esc(o.n)}</h2>${o.s?`<p class="sci">${esc(o.s)}</p>`:''}
+   ${o.t?`<p class="ds">${esc(o.t)}</p>`:''}${stats?`<div class="st">${stats}</div>`:''}
+  </div></div></div></section><section class="list"><div class="in">`;
+ if(g.length)h+=`<p class="lh">${g.length} ${g.length>1?'subdivisões':'subdivisão'}</p>`+g.map((c,i)=>`<a class="row ${c.lin}" href="#${c.id}" style="animation-delay:${Math.min(i,12)*25}ms">
+   <div class="ic">${pic(c)}</div>
+   <div><h3>${esc(c.n)}</h3>${c.s?`<p class="sci">${esc(c.s)}</p>`:''}${c.t?`<p class="ds">${esc(c.t)}</p>`:''}</div>
+   <div class="go">${c.nl?`<b>${fmt(c.nl)} ${c.nl>1?'tipos':'tipo'}</b>`:''}<span>›</span></div></a>`).join('');
+ if(lv.length)h+=`<p class="lh">${lv.length} ${lv.length>1?'espécies e tipos':'espécie ou tipo'}</p><div class="lv">`+lv.map((c,i)=>`<div class="lf ${c.lin}${c===hl?' hl':''}" id="t-${c.id}" style="animation-delay:${Math.min(i,20)*15}ms"><div class="ic">${pic(c)}</div><div><b>${esc(c.n)}</b>${c.s?`<i>${esc(c.s)}</i>`:''}</div></div>`).join('')+`</div>`;
+ if(!o.c.length)h+=`<p class="empty">As espécies deste grupo ainda serão adicionadas.</p>`;
+ h+=`<p class="foot">Classificação simplificada para consulta. Alguns agrupamentos tradicionais, como peixes, répteis, lagartos e protistas, não correspondem a um único ramo evolutivo. Silhuetas de <a href="https://www.phylopic.org">PhyloPic</a>, com o autor e a licença indicados em cada imagem; grupos sem silhueta usam desenhos próprios.</p></div></section>`;
+ app.innerHTML=h;
+}
+function route(){
+ const id=decodeURIComponent(location.hash.slice(1));
+ const o=slugs.get(id)||top;
+ render(o.grp?o:o.p);
+ const t=hl&&document.getElementById('t-'+hl.id);
+ if(t)t.scrollIntoView({block:'center'});else window.scrollTo(0,0);
+ hl=null;
+}
+addEventListener('hashchange',route);
+
+const q=document.getElementById('q'),res=document.getElementById('res');
+let hits=[],hi=0;
+function search(){
+ const v=norm(q.value.trim());
+ if(v.length<2){res.innerHTML='';hits=[];return}
+ const sc=[];
+ for(const o of all){if(!o.p)continue;const k=o.key,n=norm(o.n);
+  const s=n===v||norm(o.s)===v?0:n.startsWith(v)?1:(k.includes(' '+v)||k.includes('('+v)||k.startsWith(v))?2:k.includes(v)?3:-1;
+  if(s>=0)sc.push([s,n.length,o])}
+ sc.sort((x,y)=>x[0]-y[0]||x[1]-y[1]);
+ hits=sc.slice(0,40).map(x=>x[2]);hi=0;
+ res.innerHTML=hits.length?hits.map((o,i)=>`<li><button type="button" data-i="${i}" class="${i?'':'on'}"><b>${esc(o.n)}</b> <i>${esc(o.s)}</i><small>${esc(path(o).slice(1).slice(-3).map(a=>a.n).join(' › '))}</small></button></li>`).join(''):'<li style="padding:8px 10px;color:var(--mut)">Nada encontrado</li>';
+}
+function pick(o){
+ res.innerHTML='';q.value='';q.blur();
+ if(o.grp){location.hash=o.id}else{hl=o;const t=o.p.id;if(location.hash.slice(1)===t)route();else location.hash=t}
+}
+q.addEventListener('input',search);
+q.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){res.innerHTML='';return}
+ if(!hits.length)return;
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();hi=(hi+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;res.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on',i===hi));res.querySelector('.on')?.scrollIntoView({block:'nearest'})}
+ if(e.key==='Enter'){e.preventDefault();pick(hits[hi])}
+});
+res.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(b)pick(hits[+b.dataset.i])});
+document.addEventListener('click',e=>{if(!e.target.closest('.sr'))res.innerHTML=''});
+route();
+}
+</script>
+</body>
+</html>

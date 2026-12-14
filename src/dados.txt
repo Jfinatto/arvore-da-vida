@@ -1,0 +1,1805 @@
+d Bactérias | Bacteria | Seres de uma única célula, sem núcleo. Estão em todos os ambientes da Terra, inclusive no nosso intestino, onde ajudam na digestão. | bact
+ f Cianobactérias | Cyanobacteria | Bactérias que fazem fotossíntese. Encheram a atmosfera de oxigênio há mais de 2 bilhões de anos. | cyano
+  e Espirulina | Arthrospira
+  e Nostoc | Nostoc
+  e Prochlorococcus | Prochlorococcus
+  e Anabena | Anabaena
+  e Microcistis (florações tóxicas) | Microcystis
+ f Proteobactérias | Pseudomonadota | O maior e mais variado grupo de bactérias, com espécies do solo, da água, de plantas e causadoras de doenças. | bact
+  e Escherichia coli | Escherichia coli
+  e Salmonela | Salmonella
+  e Vibrião da cólera | Vibrio cholerae
+  e Rizóbio (fixa nitrogênio) | Rhizobium
+  e Pseudomonas | Pseudomonas
+  e Bactéria da peste | Yersinia pestis
+  e Riquétsia | Rickettsia
+  e Neissérias (meningite, gonorreia) | Neisseria
+  e Wolbachia (vive dentro de insetos) | Wolbachia
+ f Campilobactérias | Campylobacterota | Bactérias em forma de espiral ou vírgula, comuns no intestino de animais. | spiro
+  e Helicobacter (úlcera) | Helicobacter pylori
+  e Campilobacter | Campylobacter
+ f Firmicutes | Bacillota | Bactérias de parede grossa. Muitas formam esporos resistentes; incluem as do iogurte e várias causadoras de infecções. | coccus
+  e Lactobacilos | Lactobacillus
+  e Estafilococo | Staphylococcus
+  e Estreptococo | Streptococcus
+  e Clostrídio (tétano, botulismo) | Clostridium
+  e Bacilo do antraz | Bacillus anthracis
+  e Bacilo-do-feno | Bacillus subtilis
+ f Actinobactérias | Actinomycetota | Bactérias do solo que dão o cheiro de terra molhada e produzem a maioria dos antibióticos naturais. | bact
+  e Estreptomicetos | Streptomyces
+  e Bacilo da tuberculose | Mycobacterium tuberculosis
+  e Bacilo da hanseníase | Mycobacterium leprae
+  e Bifidobactérias | Bifidobacterium
+ f Espiroquetas | Spirochaetota | Bactérias longas em forma de saca-rolhas, que se movem girando o corpo. | spiro
+  e Treponema (sífilis) | Treponema pallidum
+  e Borrélia (doença de Lyme) | Borrelia
+  e Leptospira | Leptospira
+ f Bacteroidetes | Bacteroidota | Bactérias muito abundantes no intestino humano, especialistas em digerir fibras. | bact
+ f Clamídias | Chlamydiota | Bactérias minúsculas que só vivem dentro de células de outros seres. | coccus
+ f Micoplasmas | Mycoplasmatota | As menores bactérias que vivem por conta própria, sem parede celular. | coccus
+ f Deinococos | Deinococcota | Campeãs de resistência: suportam radiação mil vezes maior do que a que mataria uma pessoa. | coccus
+ f Cloroflexos | Chloroflexota | Bactérias filamentosas, algumas fotossintéticas, comuns em fontes termais e no fundo do mar. | cyano
+ f Bactérias verdes sulfurosas | Chlorobiota | Fazem fotossíntese sem produzir oxigênio, usando enxofre; vivem com pouquíssima luz. | coccus
+ f Planctomicetos | Planctomycetota | Bactérias com compartimentos internos; algumas transformam amônia em nitrogênio. | coccus
+ f Verrucomicróbios | Verrucomicrobiota | Comuns no solo e no intestino; uma delas (Akkermansia) é estudada para a saúde. | coccus
+ f Acidobactérias | Acidobacteriota | Muito abundantes nos solos, mas difíceis de cultivar em laboratório. | bact
+ f Nitrospiras | Nitrospirota | Transformam compostos de nitrogênio no solo e na água; essenciais em estações de tratamento. | spiro
+ f Termotogas | Thermotogota | Vivem em águas a até 90 °C, envoltas por uma bainha que parece uma toga. | bact
+ f Bactérias termófilas extremas | Aquificota | Entre as bactérias que suportam as maiores temperaturas, em fontes hidrotermais. | bact
+ f Fusobactérias | Fusobacteriota | Bactérias em forma de fuso que vivem na boca e no intestino. | bact
+ f Fibrobactérias | Fibrobacterota | Digerem celulose no estômago de bois e outros ruminantes. | bact
+ f Bactérias ultrapequenas | Patescibacteria | Um enorme grupo descoberto pelo DNA: bactérias minúsculas que dependem de outras. | coccus
+d Arqueias | Archaea | Parecem bactérias por fora, mas têm bioquímica própria. Muitas vivem em ambientes extremos: ferventes, ácidos ou muito salgados. | arch
+ f Euriarqueotas | Methanobacteriota | Inclui as metanogênicas, que produzem o gás metano no pântano e no estômago do gado. | arch
+  e Metanogênicas | Methanobacteriales
+  e Pirococos (fontes hidrotermais) | Pyrococcus
+ f Haloarqueias | Halobacteriota | Vivem em salinas e lagos muito salgados, onde tingem a água de rosa ou vermelho. | arch
+  e Halobactéria | Halobacterium
+  e Metanossarcina | Methanosarcina
+ f Termoplasmas | Thermoplasmatota | Arqueias sem parede celular que vivem em ambientes muito ácidos e quentes. | arch
+ f Crenarqueotas | Thermoproteota | Amantes do calor extremo: algumas crescem acima de 100 °C. | arch
+  e Sulfolobo | Sulfolobus
+  e Pirolóbio | Pyrolobus fumarii
+ f Taumarqueotas | Nitrososphaerota | Muito comuns nos oceanos e solos, oxidam amônia e participam do ciclo do nitrogênio. | arch
+ f Nanoarqueotas | Nanoarchaeota | Arqueias minúsculas que vivem presas a outras arqueias. | arch
+ f Korarqueotas | Korarchaeota | Grupo raro de fontes termais, conhecido sobretudo pelo DNA. | arch
+ f Arqueias de Asgard | Promethearchaeati | Os parentes mais próximos conhecidos das células com núcleo: nossos ancestrais distantes. | arch
+d Eucariontes | Eukaryota | Seres cujas células têm núcleo e organelas, como as mitocôndrias. Inclui animais, plantas, fungos e protistas. | cell
+ r Animais | Animalia | Seres com muitas células que se alimentam de outros seres e, na maioria, se movimentam. | quad
+  f Esponjas | Porifera | Os animais mais simples: sem órgãos nem tecidos verdadeiros, filtram a água por milhares de poros. | sponge
+   c Esponjas calcárias | Calcarea | Esqueleto de pequenas agulhas de calcário; vivem em mares rasos. | sponge
+   c Esponjas-de-vidro | Hexactinellida | Esqueleto de sílica, como vidro; vivem no fundo do mar e algumas passam de 10 mil anos. | sponge
+   c Demosponjas | Demospongiae | O grupo com mais espécies, incluindo as esponjas-de-banho naturais. | sponge
+   c Homoscleromorfas | Homoscleromorpha | Pequeno grupo de esponjas incrustantes de recifes e cavernas marinhas. | sponge
+  f Placozoários | Placozoa | Placas microscópicas de células que deslizam sobre algas. Talvez os animais de corpo mais simples. | flat
+  f Ctenóforos | Ctenophora | Águas-vivas-de-pente: nadam batendo fileiras de cílios que brilham como arco-íris. | comb
+  f Cnidários | Cnidaria | Águas-vivas, corais e anêmonas: têm tentáculos com células urticantes que disparam como arpões. | jelly
+   c Antozoários | Anthozoa | Corais e anêmonas: vivem presos ao fundo, sem fase de água-viva. | coral
+    o Corais duros | Scleractinia | Constroem os recifes com esqueleto de calcário, em parceria com algas. | coral
+    o Anêmonas-do-mar | Actiniaria | Pólipos solitários e macios; algumas abrigam peixes-palhaço. | anemone
+    o Gorgônias e corais-moles | Octocorallia | Corais com pólipos de oito tentáculos, flexíveis como leques ou plumas. | coral
+    o Corais-negros | Antipatharia | Corais de águas profundas com esqueleto escuro de proteína. | coral
+   c Águas-vivas verdadeiras | Scyphozoa | As águas-vivas clássicas, em forma de sino, comuns no litoral. | jelly
+   c Cubomedusas | Cubozoa | Vespas-do-mar: águas-vivas de corpo cúbico, algumas com veneno mortal. | jelly
+   c Hidrozoários | Hydrozoa | Grupo variado de pólipos e pequenas medusas, muitos vivendo em colônias. | jelly
+    e Hidra | Hydra
+    e Caravela-portuguesa | Physalia physalis
+    e Água-viva-imortal | Turritopsis
+    e Coral-de-fogo | Millepora
+   c Estaurozoários | Staurozoa | Águas-vivas que vivem presas às algas por um pedúnculo. | jelly
+   c Mixozoários | Myxozoa | Cnidários microscópicos que viraram parasitas de peixes e vermes. | jelly
+  f Xenacelomorfos | Xenacoelomorpha | Vermes marinhos minúsculos e simples, sem intestino verdadeiro. | flat
+  f Platelmintos | Platyhelminthes | Vermes achatados: alguns vivem livres na água, outros são parasitas como a tênia. | flat
+   x Planárias | Turbellaria | Vermes achatados de vida livre, famosos por regenerar o corpo inteiro a partir de um pedaço. | flat
+   c Tênias | Cestoda | Solitárias: vermes parasitas em fita, que vivem no intestino de vertebrados. | worm
+   c Trematódeos | Trematoda | Vermes parasitas com ventosas, como o esquistossomo da barriga-d'água. | flat
+    e Esquistossomo | Schistosoma
+    e Fascíola | Fasciola hepatica
+   c Monogêneos | Monogenea | Parasitas que vivem nas brânquias e na pele de peixes. | flat
+  f Gastrotríquios | Gastrotricha | Animais microscópicos com o ventre coberto de cílios, que vivem entre grãos de areia. | nema
+  f Gnatostomulídeos | Gnathostomulida | Vermes microscópicos com mandíbulas, que vivem em areias sem oxigênio. | flat
+  f Micrognatozoários | Micrognathozoa | Um único animal microscópico de mandíbulas complexas, descoberto numa fonte da Groenlândia. | flat
+  f Rotíferos | Rotifera | Animais microscópicos com uma coroa de cílios que gira como roda, comuns em água doce. | nema
+   e Rotíferos de água doce | Monogononta
+   e Rotíferos bdeloides | Bdelloidea
+   e Vermes-de-cabeça-espinhosa | Acanthocephala
+  f Nemertinos | Nemertea | Vermes-fita marinhos que capturam presas com uma tromba que dispara para fora. | worm
+  f Anelídeos | Annelida | Vermes de corpo dividido em anéis, como a minhoca e a sanguessuga. | worm
+   x Oligoquetas | Oligochaeta | Minhocas: arejam e adubam o solo ao cavar e comer terra. | worm
+    e Minhoca | Lumbricus
+    e Minhocuçu | Rhinodrilus
+    e Minhoca-vermelha | Eisenia
+   x Sanguessugas | Hirudinea | Anelídeos com ventosas; muitas se alimentam de sangue. | worm
+   c Poliquetas | Polychaeta | Vermes marinhos com cerdas e patinhas em cada anel, muitas vezes coloridos. | worm
+    e Nereis | Nereis
+    e Verme-de-fogo | Amphinomidae
+    e Vermes-espanadores | Sabellidae
+    e Vermes-tubulares gigantes | Riftia
+   x Sipúnculos | Sipuncula | Vermes-amendoim: marinhos, de corpo sem anéis visíveis. | worm
+   x Vermes-colher | Echiura | Vermes marinhos com uma tromba em forma de colher. | worm
+  f Moluscos | Mollusca | Animais de corpo mole, muitos com concha: caramujos, mexilhões, polvos e lulas. | snail
+   c Gastrópodes | Gastropoda | Caracóis, caramujos e lesmas: andam sobre um pé musculoso. | snail
+    e Caracol terrestre | Helix
+    e Caramujo-africano | Lissachatina fulica
+    e Lesma | Limacidae
+    e Lesma-do-mar (nudibrânquio) | Nudibranchia
+    e Lebre-do-mar | Aplysia
+    e Búzio | Buccinidae
+    e Caramujo-cone | Conus
+    e Lapa | Patellidae
+    e Abalone | Haliotis
+    e Aruá (caramujo-maçã) | Pomacea
+    e Caramujo da esquistossomose | Biomphalaria
+   c Bivalves | Bivalvia | Moluscos de duas conchas que filtram a água: ostras, mexilhões e vieiras. | clam
+    e Ostra | Ostreidae
+    e Ostra-perlífera | Pteriidae
+    e Mexilhão (marisco) | Mytilidae
+    e Mexilhão-dourado | Limnoperna fortunei
+    e Vieira | Pectinidae
+    e Berbigão | Cardiidae
+    e Amêijoa (vôngole) | Veneridae
+    e Concha-gigante | Tridacna
+    e Teredo (busano) | Teredinidae
+   c Cefalópodes | Cephalopoda | Polvos, lulas e náutilos: os invertebrados mais inteligentes, com tentáculos e jato-propulsão. | octo
+    e Polvo | Octopoda
+    e Lula | Teuthida
+    e Lula-gigante | Architeuthis
+    e Lula-colossal | Mesonychoteuthis
+    e Sépia (choco) | Sepiida
+    e Náutilo | Nautilus
+    e Lula-vampira-do-inferno | Vampyroteuthis
+    e Argonauta | Argonauta
+    e Amonites (extintos) | Ammonoidea
+   c Quítons | Polyplacophora | Moluscos achatados com oito placas na concha, presos às rochas. | clam
+   c Dentes-de-elefante | Scaphopoda | Moluscos com concha em forma de presa, enterrados na areia do mar. | clam
+   c Monoplacóforos | Monoplacophora | Moluscos de concha única do fundo do mar, já tidos como extintos. | clam
+  f Briozoários | Bryozoa | Colônias minúsculas que formam crostas e tufos sobre rochas e algas. | coral
+  f Braquiópodes | Brachiopoda | Parecem bivalves, mas são outro grupo; alguns quase não mudaram em 500 milhões de anos. | clam
+  f Foronídeos | Phoronida | Vermes marinhos que vivem em tubos, com uma coroa de tentáculos. | anemone
+  f Entoproctos | Entoprocta | Animais minúsculos presos ao fundo, com uma coroa de tentáculos. | anemone
+  f Ciclióforos | Cycliophora | Animais microscópicos que vivem presos à boca de lagostas. | flat
+  f Diciemídeos | Dicyemida | Parasitas microscópicos que vivem nos rins de polvos e lulas. | flat
+  f Ortonectídeos | Orthonectida | Parasitas minúsculos de invertebrados marinhos, de corpo muito simples. | flat
+  f Quetognatos | Chaetognatha | Vermes-flecha: predadores transparentes do plâncton, com espinhos na cabeça. | nema
+  f Nematódeos | Nematoda | Vermes cilíndricos. Estão em toda parte: no solo, no mar e como parasitas. | nema
+   e Lombriga | Ascaris lumbricoides
+   e Ancilóstomo (amarelão) | Ancylostoma
+   e Oxiúro | Enterobius
+   e Filária (elefantíase) | Wuchereria
+   e Bicho-geográfico | Ancylostoma braziliense
+   e Triquina | Trichinella
+   e C. elegans | Caenorhabditis elegans
+   e Nematoides de raízes | Meloidogyne
+  f Nematomorfos | Nematomorpha | Vermes-crina: parasitas de insetos quando jovens e livres na água quando adultos. | nema
+  f Priapulídeos | Priapulida | Vermes marinhos que vivem enterrados, com uma tromba espinhosa. | worm
+  f Quinorrincos | Kinorhyncha | Animais microscópicos de corpo segmentado e espinhoso, que vivem na lama do mar. | centi
+  f Loricíferos | Loricifera | Animais microscópicos protegidos por uma couraça; alguns vivem sem oxigênio. | nema
+  f Tardígrados | Tardigrada | Ursos-d'água: microscópicos e quase indestrutíveis, sobrevivem até ao vácuo do espaço. | tardi
+  f Onicóforos | Onychophora | Vermes-de-veludo: com patinhas, caçam lançando uma cola pegajosa. | centi
+  f Artrópodes | Arthropoda | O maior filo de animais: corpo com armadura externa e patas articuladas. São mais de 1 milhão de espécies conhecidas. | beetle
+   x Quelicerados | Chelicerata | Artrópodes com quelíceras (pinças junto à boca) e sem antenas: aranhas, escorpiões e ácaros. | spider
+    c Aracnídeos | Arachnida | Oito patas e corpo em duas partes: aranhas, escorpiões, ácaros e carrapatos. | spider
+     o Aranhas | Araneae | Produzem seda e quase todas têm veneno para caçar. São mais de 50 mil espécies. | spider
+      a Caranguejeiras | Theraphosidae | As tarântulas: aranhas grandes e peludas, pouco perigosas para pessoas. | spider
+       e Caranguejeira-rosa-do-chile | Grammostola rosea
+       e Tarântula-golias | Theraphosa blondi
+      a Viúvas-negras | Theridiidae | Aranhas de teia irregular; as viúvas têm veneno neurotóxico. | spider
+      a Aranha-marrom | Sicariidae | Aranhas pequenas e caseiras cujo veneno causa feridas na pele. | spider
+      a Armadeiras | Ctenidae | Aranhas caçadoras que se erguem para atacar; veneno potente. | spider
+      a Tecelãs de teia redonda | Araneidae | As aranhas-de-jardim, que tecem as clássicas teias circulares. | spider
+      a Aranhas-saltadoras | Salticidae | Pequenas, de olhos enormes, caçam pulando sobre a presa. | spider
+      a Aranhas-lobo | Lycosidae | Caçadoras de chão; a fêmea carrega os filhotes nas costas. | spider
+      a Aranhas-caranguejo | Thomisidae | Esperam em flores, às vezes mudando de cor para se camuflar. | spider
+      a Aranhas-de-teia-de-funil | Atracidae | Aranhas australianas de veneno muito perigoso. | spider
+      a Aranhas-de-alçapão | Ctenizidae | Vivem em tocas com uma tampa articulada. | spider
+      a Aranhas-pernilongas | Pholcidae | As aranhas de pernas finíssimas dos cantos de casa. | spider
+     o Escorpiões | Scorpiones | Pinças na frente e cauda com ferrão venenoso. Brilham sob luz ultravioleta. | scorp
+      e Escorpião-amarelo | Tityus serrulatus
+      e Escorpião-marrom | Tityus bahiensis
+      e Escorpião-imperador | Pandinus imperator
+     o Ácaros e carrapatos | Acari | Aracnídeos minúsculos; alguns parasitas, outros vivem na poeira ou no solo. | mite
+      e Carrapato | Ixodida
+      e Carrapato-estrela | Amblyomma
+      e Ácaro-da-poeira | Dermatophagoides
+      e Ácaro-da-sarna | Sarcoptes scabiei
+      e Micuim | Trombiculidae
+     o Opiliões | Opiliones | Parecem aranhas de pernas longas, mas têm o corpo inteiriço e não fazem seda. | spider
+     o Pseudoescorpiões | Pseudoscorpiones | Escorpiõezinhos sem cauda, de poucos milímetros, que vivem até em livros. | scorp
+     o Solífugos | Solifugae | Aranhas-camelo do deserto: rápidas, com mandíbulas enormes. | spider
+     o Amblipígios | Amblypygi | Aranhas-chicote: achatadas, com patas da frente longas como antenas. | spider
+     o Escorpiões-vinagre | Thelyphonida | Parecem escorpiões com cauda fina e soltam um jato com cheiro de vinagre. | scorp
+    c Límulos | Xiphosura | Caranguejos-ferradura: fósseis vivos de sangue azul. | crab
+    c Aranhas-do-mar | Pycnogonida | Artrópodes marinhos de corpo minúsculo e pernas compridas. | spider
+    x Euriptéridos (extintos) | Eurypterida | Escorpiões-do-mar: alguns passavam de 2 metros, há mais de 250 milhões de anos. | scorp
+   x Miriápodes | Myriapoda | Muitas patas: centopeias, lacraias e piolhos-de-cobra. | centi
+    c Centopeias e lacraias | Chilopoda | Um par de patas por segmento; predadoras com garras venenosas. | centi
+    c Piolhos-de-cobra | Diplopoda | Gongolos: dois pares de patas por segmento; comem folhas mortas e se enrolam. | centi
+    c Sínfilos | Symphyla | Pequenos e brancos, vivem no solo. | centi
+    c Paurópodes | Pauropoda | Miriápodes minúsculos com antenas ramificadas. | centi
+   x Crustáceos | Crustacea | Artrópodes quase sempre aquáticos, com duas antenas: caranguejos, camarões e cracas. | crab
+    c Malacostráceos | Malacostraca | O grupo dos crustáceos maiores: caranguejos, camarões, lagostas e tatuzinhos. | crab
+     o Decápodes | Decapoda | Dez patas: caranguejos, siris, camarões e lagostas. | crab
+      a Caranguejos | Brachyura | Corpo largo e achatado, com o abdome dobrado por baixo. | crab
+       e Siri | Portunidae
+       e Guaiamum | Cardisoma guanhumi
+       e Caranguejo-uçá | Ucides cordatus
+       e Chama-maré | Uca
+       e Maria-farinha | Ocypode
+       e Caranguejo-aranha-japonês | Macrocheira kaempferi
+      a Ermitões e afins | Anomura | Inclui os ermitões, que moram em conchas vazias, e o caranguejo-dos-coqueiros. | crab
+       e Ermitão (paguro) | Paguroidea
+       e Caranguejo-dos-coqueiros | Birgus latro
+       e Caranguejo-real | Lithodidae
+      a Lagostas e lagostins | Astacidea e Achelata | Corpo alongado, cauda musculosa e, muitas vezes, garras grandes. | shrimp
+       e Lagosta | Nephropidae
+       e Lagosta-espinhosa | Palinuridae
+       e Cavaquinha | Scyllaridae
+       e Lagostim | Astacoidea
+      a Camarões | Dendrobranchiata e Caridea | Corpo alongado e comprimido, nadam com patinhas do abdome. | shrimp
+       e Camarão-branco e rosa | Penaeidae
+       e Pitu (camarão-de-água-doce) | Macrobrachium
+       e Camarão-pistola | Alpheidae
+     o Krill | Euphausiacea | Pequenos camarões do mar aberto; alimento principal das baleias. | shrimp
+     o Isópodes | Isopoda | Tatuzinhos-de-jardim, baratinhas-da-praia e o isópode-gigante do fundo do mar. | shrimp
+     o Anfípodes | Amphipoda | Pulgas-da-praia e pequenos crustáceos achatados de lado. | shrimp
+     o Tamarutacas | Stomatopoda | Camarões-louva-deus: o soco mais rápido do reino animal. | shrimp
+    c Copépodes | Copepoda | Crustáceos minúsculos do plâncton; talvez os animais mais numerosos do planeta. | shrimp
+    c Cracas | Cirripedia | Crustáceos que vivem colados em rochas, cascos e baleias, filtrando a água com as patas. | clam
+    c Branquiópodes | Branchiopoda | Crustáceos de água doce e salgada, como a pulga-d'água e a artêmia. | shrimp
+     e Pulga-d'água | Daphnia
+     e Artêmia | Artemia
+     e Triops | Triops
+    c Ostrácodes | Ostracoda | Crustáceos minúsculos dentro de duas conchinhas. | clam
+    c Remipédios | Remipedia | Crustáceos cegos de cavernas submersas. | centi
+   x Trilobitas (extintos) | Trilobita | Artrópodes marinhos que dominaram os mares por quase 300 milhões de anos. | mite
+   x Hexápodes primitivos | Entognatha | Seis patas, mas sem asas e com a boca escondida: parentes dos insetos. | ant
+    c Colêmbolos | Collembola | Saltam com uma mola na barriga; incontáveis no solo. | ant
+    c Proturos | Protura | Minúsculos e sem antenas, vivem no solo. | ant
+    c Dipluros | Diplura | Pequenos, sem olhos, com dois "rabinhos" na ponta. | ant
+   c Insetos | Insecta | Seis patas, corpo em três partes e, na maioria, asas. São o grupo com mais espécies da Terra. | beetle
+    o Besouros | Coleoptera | O primeiro par de asas virou uma capa dura. São cerca de 400 mil espécies. | beetle
+     a Joaninhas | Coccinellidae | Pequenos besouros redondos e coloridos que comem pulgões. | beetle
+     a Escaravelhos | Scarabaeidae | Besouros robustos: rola-bostas, besouros-rinoceronte e os gigantes golias. | beetle
+      e Rola-bosta | Scarabaeinae
+      e Besouro-rinoceronte | Dynastinae
+      e Besouro-hércules | Dynastes hercules
+      e Besouro-golias | Goliathus
+     a Gorgulhos e carunchos | Curculionidae | Besouros de focinho comprido; muitos são pragas de grãos. | beetle
+     a Vaga-lumes | Lampyridae | Besouros que piscam luz para atrair parceiros. | beetle
+     a Tec-tecs | Elateridae | Saltam com um estalo; alguns têm luzes no corpo. | beetle
+     a Besouros-veado | Lucanidae | Machos com mandíbulas enormes, como chifres. | beetle
+     a Serra-paus | Cerambycidae | Longicórneos de antenas muito longas, cujas larvas cavam madeira. | beetle
+      e Besouro-titã | Titanus giganteus
+      e Arlequim | Acrocinus longimanus
+     a Besouros-d'água | Dytiscidae | Nadadores que levam uma bolha de ar para respirar. | beetle
+     a Besouros-tigre | Cicindelidae | Caçadores velocíssimos de pernas longas. | beetle
+     a Carabídeos | Carabidae | Besouros predadores de chão; inclui o besouro-bombardeiro. | beetle
+     a Vaquinhas | Chrysomelidae | Besouros-de-folha pequenos e coloridos. | beetle
+     a Tenébrios | Tenebrionidae | O bicho-da-farinha e besouros de lugares secos. | beetle
+     a Potós | Staphylinidae | Besouros finos de asas curtas; o potó queima a pele. | beetle
+    o Borboletas e mariposas | Lepidoptera | Asas cobertas de escamas e boca em forma de canudo. As larvas são lagartas. | bfly
+     a Ninfalídeos | Nymphalidae | A maior família de borboletas, incluindo a monarca e a azul-seda. | bfly
+      e Monarca | Danaus plexippus
+      e Azul-seda (morfo) | Morpho
+      e Borboleta-coruja | Caligo
+      e Maria-boba | Heliconius
+     a Rabo-de-andorinha | Papilionidae | Borboletas grandes, muitas com "caudas" nas asas traseiras. | bfly
+     a Borboletas-amarelas e brancas | Pieridae | Borboletas de cores claras, comuns em jardins. | bfly
+     a Borboletas-azuis | Lycaenidae | Pequenas e brilhantes; muitas lagartas vivem com formigas. | bfly
+     a Bicho-da-seda | Bombycidae | Mariposas cujas lagartas tecem casulos de seda. | bfly
+     a Mariposas-imperador | Saturniidae | Mariposas enormes, como a mariposa-atlas e a mariposa-lua. | bfly
+      e Mariposa-atlas | Attacus atlas
+      e Mariposa-lua | Actias
+     a Esfinges | Sphingidae | Mariposas-beija-flor: voo rápido e língua muito longa. | bfly
+     a Mariposas-tigre e bruxas | Erebidae | Família enorme de mariposas, incluindo a bruxa e as mariposas-tigre. | bfly
+     a Traças-das-roupas | Tineidae | Mariposas pequenas cujas larvas comem tecidos. | bfly
+     a Taturanas | Megalopygidae | Mariposas cujas lagartas peludas queimam a pele. | bfly
+    o Moscas e mosquitos | Diptera | Só um par de asas; o outro virou pequenos órgãos de equilíbrio. | fly
+     e Mosca-doméstica | Musca domestica
+     e Mosca-das-frutas | Drosophila
+     e Varejeira | Calliphoridae
+     e Mosca tsé-tsé | Glossina
+     e Mutuca | Tabanidae
+     e Mosquito-da-dengue | Aedes aegypti
+     e Pernilongo (muriçoca) | Culex
+     e Mosquito-prego (malária) | Anopheles
+     e Mosquito-palha | Phlebotominae
+     e Borrachudo | Simuliidae
+     e Moscas-das-flores | Syrphidae
+     e Pernilongo-gigante | Tipulidae
+     e Mosca-do-berne | Dermatobia hominis
+    o Abelhas, vespas e formigas | Hymenoptera | Dois pares de asas finas; muitas vivem em sociedades organizadas. | bee
+     a Abelhas | Anthophila | Vespas que passaram a se alimentar de pólen; as principais polinizadoras. | bee
+      e Abelha-europeia | Apis mellifera
+      e Abelhas sem ferrão (jataí, uruçu) | Meliponini
+      e Mamangavas | Bombus
+      e Abelhas-carpinteiras | Xylocopa
+      e Abelhas-das-orquídeas | Euglossini
+     a Vespas sociais | Vespidae | Marimbondos e vespões, que constroem ninhos de papel. | bee
+      e Marimbondos | Polistinae
+      e Vespões | Vespa
+      e Vespa-mandarina | Vespa mandarinia
+     a Formigas | Formicidae | Insetos sociais em colônias com rainha e operárias. | ant
+      e Saúvas | Atta
+      e Formiga-lava-pés | Solenopsis
+      e Tocandira (formiga-bala) | Paraponera clavata
+      e Formigas-de-correição | Ecitoninae
+      e Formigas-carpinteiras | Camponotus
+      e Formigas-tecelãs | Oecophylla
+     a Vespas caçadoras de aranhas | Pompilidae | Paralisam aranhas para alimentar as larvas. | bee
+     a Vespas parasitoides | Ichneumonidae | Depositam ovos dentro de outros insetos. | bee
+     a Vespas-de-galha | Cynipidae | Fazem as plantas formarem galhas onde as larvas vivem. | bee
+     a Vespas-do-figo | Agaonidae | As únicas polinizadoras das figueiras. | bee
+     a Vespas-serra | Symphyta | Vespas primitivas sem "cintura", cujas larvas comem folhas. | bee
+    o Percevejos, cigarras e pulgões | Hemiptera | Boca em forma de agulha para sugar seiva ou sangue. | hopper
+     e Cigarras | Cicadidae
+     e Pulgões | Aphidoidea
+     e Cochonilhas | Coccoidea
+     e Barbeiro (doença de Chagas) | Triatominae
+     e Percevejo-de-cama | Cimex
+     e Maria-fedida | Pentatomidae
+     e Barata-d'água | Belostomatidae
+     e Cigarrinhas | Cicadellidae
+     e Jequitiranaboia | Fulgora laternaria
+     e Mosca-branca | Aleyrodidae
+     e Alfaiates | Gerridae
+    o Gafanhotos e grilos | Orthoptera | Pernas traseiras de salto; os machos cantam esfregando asas ou pernas. | hopper
+     e Gafanhotos | Caelifera
+     e Gafanhotos migratórios | Schistocerca
+     e Grilos | Gryllidae
+     e Esperanças | Tettigoniidae
+     e Paquinhas | Gryllotalpidae
+    o Baratas e cupins | Blattodea | Os cupins são, na verdade, baratas que se tornaram sociais. | beetle
+     e Barata-americana | Periplaneta americana
+     e Barata-alemã (francesinha) | Blattella germanica
+     e Cupins | Termitoidae
+    o Louva-a-deus | Mantodea | Predadores de patas dianteiras em forma de garra, que giram a cabeça. | hopper
+    o Bichos-pau | Phasmatodea | Mestres da camuflagem, imitam galhos e folhas. | hopper
+    o Libélulas e donzelinhas | Odonata | Caçadoras aéreas de olhos enormes; as larvas vivem na água. | dfly
+     e Libélulas | Anisoptera
+     e Donzelinhas | Zygoptera
+    o Efêmeras | Ephemeroptera | Adultos vivem só horas ou dias, depois de anos como larvas na água. | dfly
+    o Tesourinhas | Dermaptera | Insetos com uma pinça na ponta do abdome. | ant
+    o Pulgas | Siphonaptera | Insetos sem asas que saltam e sugam sangue. | mite
+     e Pulga | Pulicidae
+     e Bicho-de-pé | Tunga penetrans
+    o Piolhos | Psocodea | Insetos achatados e sem asas, parasitas de aves e mamíferos. | mite
+    o Tripes | Thysanoptera | Insetos minúsculos de asas franjadas, pragas de flores. | ant
+    o Formigas-leão e crisopídeos | Neuroptera | Asas rendadas; as larvas da formiga-leão fazem armadilhas na areia. | dfly
+    o Tricópteros | Trichoptera | Parecem mariposas; as larvas fazem casinhas de pedrinhas na água. | bfly
+    o Plecópteros | Plecoptera | Larvas aquáticas que só vivem em água limpa. | dfly
+    o Traças-de-livro | Zygentoma | Insetos prateados primitivos, sem asas. | ant
+    o Moscas-escorpião | Mecoptera | Machos com a ponta do abdome curvada como cauda de escorpião. | fly
+  f Equinodermos | Echinodermata | Animais marinhos de simetria em cinco partes e esqueleto de placas: estrelas e ouriços. | star
+   c Estrelas-do-mar | Asteroidea | Braços que se regeneram e um estômago que sai do corpo para digerir. | star
+   c Ofiúros | Ophiuroidea | Serpentes-do-mar: braços finos e muito ágeis. | star
+   c Ouriços-do-mar e bolachas-da-praia | Echinoidea | Corpo esférico ou achatado, coberto de espinhos. | urchin
+    e Ouriço-do-mar | Echinoida
+    e Bolacha-da-praia | Clypeasteroida
+   c Pepinos-do-mar | Holothuroidea | Corpo mole e alongado, vivem no fundo comendo sedimento. | worm
+   c Lírios-do-mar | Crinoidea | Parecem plantas presas ao fundo, com braços plumosos. | coral
+  f Hemicordados | Hemichordata | Parentes próximos dos cordados, como os vermes-bolota. | worm
+   e Vermes-bolota | Enteropneusta
+   e Pterobrânquios | Pterobranchia
+  f Cordados | Chordata | Animais com notocorda, um eixo de sustentação nas costas. Inclui os vertebrados. | fish
+   x Tunicados | Tunicata | Ascídias e salpas: as larvas lembram girinos; os adultos viram sacos filtradores. | tunic
+    e Ascídias | Ascidiacea
+    e Salpas | Thaliacea
+    e Apendiculárias | Appendicularia
+   x Anfioxos | Cephalochordata | Pequenos animais marinhos em forma de peixinho, sem crânio nem vértebras. | lance
+   x Vertebrados | Vertebrata | Animais com coluna vertebral e crânio. Aqui aparecem nos grupos tradicionais, mais fáceis de reconhecer. | fish
+    x Peixes sem mandíbula | Cyclostomata | Lampreias e peixes-bruxa: boca redonda, sem mandíbula. | eel
+     e Lampreias | Petromyzontiformes
+     e Peixes-bruxa | Myxini
+    x Peixes encouraçados (extintos) | Placodermi | Peixes com placas ósseas na cabeça, como o gigante Dunkleosteus. | shark
+     e Dunkleosteus | Dunkleosteus
+    c Peixes cartilaginosos | Chondrichthyes | Esqueleto de cartilagem em vez de osso: tubarões, raias e quimeras. | shark
+     x Tubarões | Selachimorpha | Predadores com várias fileiras de dentes que se renovam a vida toda. | shark
+      e Tubarão-branco | Carcharodon carcharias
+      e Tubarão-baleia | Rhincodon typus
+      e Tubarão-martelo | Sphyrnidae
+      e Tubarão-tigre | Galeocerdo cuvier
+      e Tubarão-cabeça-chata | Carcharhinus leucas
+      e Tubarão-mako | Isurus
+      e Tubarão-azul | Prionace glauca
+      e Tubarão-frade | Cetorhinus maximus
+      e Tubarão-lixa | Ginglymostoma cirratum
+      e Tubarão-da-groenlândia | Somniosus microcephalus
+      e Tubarão-raposa | Alopias
+      e Cação-anjo | Squatina
+      e Tubarão-duende | Mitsukurina owstoni
+      e Tubarão-cobra | Chlamydoselachus
+      e Tubarão-boca-grande | Megachasma pelagios
+      e Cação-bagre | Squalus
+      e Tubarão-serra | Pristiophoridae
+      e Megalodonte (extinto) | Otodus megalodon
+     x Raias | Batoidea | Corpo achatado com nadadeiras em forma de asa. | ray
+      e Raia-manta (jamanta) | Mobula birostris
+      e Arraia-de-ferrão | Dasyatidae
+      e Arraia de água doce | Potamotrygonidae
+      e Raia-elétrica | Torpediniformes
+      e Peixe-serra | Pristidae
+      e Raia-viola | Rhinobatidae
+     x Quimeras | Holocephali | Peixes-fantasma do fundo do mar, parentes antigos dos tubarões. | fish
+    c Peixes ósseos | Actinopterygii | Peixes de esqueleto ósseo e nadadeiras com raios: quase todos os peixes que conhecemos. | fish
+     o Bichires | Polypteriformes | Peixes africanos primitivos que respiram ar. | eel
+     o Esturjões | Acipenseriformes | Peixes antigos com placas ósseas; suas ovas são o caviar. | shark
+     o Pirarucu e aruanã | Osteoglossiformes | Peixes de "língua óssea"; o pirarucu é um dos maiores de água doce. | fish
+      e Pirarucu | Arapaima gigas
+      e Aruanã | Osteoglossum
+     o Enguias | Anguilliformes | Peixes de corpo serpentiforme, como a moreia. | eel
+      e Enguia | Anguilla
+      e Moreia | Muraenidae
+      e Congro | Congridae
+     o Sardinhas e arenques | Clupeiformes | Peixes pequenos que andam em grandes cardumes. | fish
+      e Sardinha | Sardinella
+      e Arenque | Clupea
+      e Manjuba e anchova | Engraulidae
+     o Carpas | Cypriniformes | O maior grupo de peixes de água doce, incluindo o peixe-dourado. | fish
+      e Carpa | Cyprinus carpio
+      e Peixe-dourado (kinguio) | Carassius auratus
+      e Paulistinha (peixe-zebra) | Danio rerio
+     o Lambaris e piranhas | Characiformes | Peixes de água doce, muito diversos na América do Sul. | fish
+      e Piranha | Pygocentrus
+      e Pacu | Piaractus
+      e Tambaqui | Colossoma macropomum
+      e Dourado | Salminus brasiliensis
+      e Lambari | Astyanax
+      e Neon | Paracheirodon
+      e Traíra | Hoplias
+      e Curimbatá | Prochilodus
+     o Bagres | Siluriformes | Peixes de couro com barbilhões, como bigodes. | fish
+      e Bagre | Pimelodidae
+      e Cascudo | Loricariidae
+      e Pintado (surubim) | Pseudoplatystoma
+      e Piraíba | Brachyplatystoma filamentosum
+      e Candiru | Vandellia
+      e Coridora | Corydoras
+     o Poraquê e peixes-elétricos | Gymnotiformes | Peixes que produzem eletricidade para se orientar e, no poraquê, para atacar. | eel
+     o Salmões e trutas | Salmoniformes | Peixes de águas frias; muitos sobem os rios para desovar. | fish
+      e Salmão | Salmo salar
+      e Truta | Oncorhynchus mykiss
+     o Lúcios | Esociformes | Predadores de emboscada de rios e lagos do norte. | fish
+     o Bacalhaus | Gadiformes | Peixes de águas frias muito pescados. | fish
+      e Bacalhau | Gadus
+      e Merluza | Merluccius
+      e Hadoque | Melanogrammus
+     o Peixes-pescadores | Lophiiformes | Atraem presas com uma "isca" na cabeça; alguns brilham no escuro. | fish
+      e Tamboril | Lophius
+      e Diabo-negro | Melanocetus
+     o Peixes-voadores e agulhas | Beloniformes | Peixes de superfície; os voadores planam sobre a água. | fish
+     o Barrigudinhos | Cyprinodontiformes | Guppy, molinésia e outros peixes pequenos de aquário. | fish
+     o Cavalos-marinhos e afins | Syngnathiformes | Focinho em tubo; no cavalo-marinho é o macho que fica "grávido". | seahorse
+      e Cavalo-marinho | Hippocampus
+      e Dragão-marinho | Phycodurus
+      e Peixe-cachimbo | Syngnathinae
+     o Peixe-remo e opah | Lampriformes | Peixes de mar aberto; o peixe-remo passa de 8 metros. | eel
+     o Linguados | Pleuronectiformes | Peixes achatados com os dois olhos do mesmo lado. | ray
+      e Linguado | Paralichthyidae
+      e Halibute | Hippoglossus
+     o Baiacus e peixes-lua | Tetraodontiformes | Peixes de formas estranhas; o baiacu infla e tem veneno. | fish
+      e Baiacu | Tetraodontidae
+      e Baiacu-de-espinho | Diodontidae
+      e Peixe-lua | Mola mola
+      e Peixe-porco | Balistidae
+      e Peixe-cofre | Ostraciidae
+     o Peixes-escorpião | Scorpaeniformes | Peixes com espinhos venenosos e ótima camuflagem. | fish
+      e Peixe-leão | Pterois
+      e Peixe-pedra | Synanceia
+      e Mangangá | Scorpaena
+     o Ciclídeos | Cichliformes | Peixes de água doce que cuidam dos filhotes, como a tilápia e o tucunaré. | fish
+      e Tilápia | Oreochromis
+      e Tucunaré | Cichla
+      e Acará-disco | Symphysodon
+      e Acará-bandeira | Pterophyllum
+      e Oscar (apaiari) | Astronotus
+     o Atuns e cavalas | Scombriformes | Nadadores velozes do mar aberto. | fish
+      e Atum | Thunnus
+      e Cavala | Scomberomorus
+      e Cavalinha | Scomber
+      e Peixe-espada | Trichiurus
+     o Peixes-de-bico | Istiophoriformes | Espadarte, marlins e peixe-vela: bico em forma de espada. | fish
+      e Espadarte | Xiphias gladius
+      e Marlim | Makaira
+      e Peixe-vela | Istiophorus
+     o Peixes-de-recife e percas | Perciformes e afins | O maior conjunto de peixes, com muitas espécies coloridas de recifes. | fish
+      e Peixe-palhaço | Amphiprioninae
+      e Donzelas | Pomacentridae
+      e Robalo | Centropomus
+      e Garoupa e badejo | Epinephelidae
+      e Vermelho e pargo | Lutjanidae
+      e Peixe-anjo | Pomacanthidae
+      e Peixe-borboleta | Chaetodontidae
+      e Peixe-papagaio | Scaridae
+      e Bodião | Labridae
+      e Peixe-cirurgião | Acanthuridae
+      e Gobis (amborés) | Gobiidae
+      e Blênios | Blenniidae
+      e Peixe-de-briga (betta) | Betta splendens
+      e Peixe-arqueiro | Toxotes
+      e Rêmora | Echeneidae
+      e Corvina e pescada | Sciaenidae
+      e Perca | Perca
+      e Barracuda (bicuda) | Sphyraena
+      e Xaréu e olho-de-boi | Carangidae
+      e Dourado-do-mar | Coryphaena hippurus
+      e Tainha | Mugilidae
+     o Peixes-das-profundezas | Stomiiformes | Peixes do mar profundo, de dentes enormes e luzes próprias. | fish
+      e Peixe-víbora | Chauliodus
+      e Peixe-dragão | Stomiidae
+      e Peixe-machado | Sternoptychidae
+     o Peixes-lanterna | Myctophiformes | Pequenos peixes luminosos, entre os vertebrados mais numerosos do planeta. | fish
+    c Peixes de nadadeiras carnudas | Sarcopterygii | Nadadeiras com ossos, como braços: o grupo de onde vieram os animais terrestres. | fish
+     e Celacanto | Latimeria
+     x Peixes pulmonados | Dipnoi | Peixes que respiram ar com pulmões e sobrevivem à seca enterrados. | eel
+      e Piramboia | Lepidosiren paradoxa
+      e Peixe-pulmonado-africano | Protopterus
+      e Peixe-pulmonado-australiano | Neoceratodus
+     e Tiktaalik (extinto) | Tiktaalik
+    c Anfíbios | Amphibia | Vivem entre a água e a terra: em geral nascem como larvas aquáticas e respiram também pela pele. | frog
+     o Sapos, rãs e pererecas | Anura | Anfíbios sem cauda quando adultos, de pernas traseiras fortes para saltar. | frog
+      a Sapos | Bufonidae | Pele grossa e rugosa, com glândulas de veneno atrás dos olhos. | frog
+       e Sapo-cururu | Rhinella
+       e Sapo-boi | Rhinella marina
+       e Sapo-comum-europeu | Bufo bufo
+       e Sapo-dourado (extinto) | Incilius periglenes
+      a Pererecas | Hylidae | Anuros que sobem em árvores, com discos adesivos na ponta dos dedos. | frog
+       e Perereca | Hylidae
+       e Perereca-de-olhos-vermelhos | Agalychnis callidryas
+       e Perereca-macaco | Phyllomedusa
+       e Perereca-de-banheiro | Scinax
+       e Sapo-ferreiro | Boana faber
+       e Perereca-verde | Hyla
+      a Rãs verdadeiras | Ranidae | Pele lisa e úmida, pernas longas e grandes saltos. | frog
+       e Rã-touro | Aquarana catesbeiana
+       e Rã-verde-europeia | Pelophylax
+      a Rãs-pimenta e rãs-manteiga | Leptodactylidae | Rãs sul-americanas que fazem ninhos de espuma. | frog
+       e Rã-pimenta | Leptodactylus labyrinthicus
+       e Rã-manteiga | Leptodactylus latrans
+       e Rã-cachorro | Physalaemus
+      a Rãs-dardo venenosas | Dendrobatidae | Pequenas, de cores vivas que avisam: são muito venenosas. | frog
+       e Rã-dardo-dourada | Phyllobates terribilis
+       e Rã-flecha-azul | Dendrobates tinctorius
+       e Rã-morango | Oophaga pumilio
+      a Untanhas | Ceratophryidae | Sapos-de-chifre de boca enorme, que engolem presas grandes. | frog
+       e Untanha | Ceratophrys
+      a Rãs-de-vidro | Centrolenidae | Barriga transparente, que mostra os órgãos. | frog
+      a Sapinhos-pingo-de-ouro | Brachycephalidae | Sapinhos minúsculos da Mata Atlântica, que nascem já sem girino. | frog
+      a Sapos-pipa | Pipidae | Anuros totalmente aquáticos e achatados. | frog
+       e Sapo-pipa | Pipa pipa
+       e Rã-de-unhas-africana | Xenopus
+      a Rã-golias | Conrauidae | A maior rã do mundo, da África, com mais de 3 kg. | frog
+      a Rãs-voadoras | Rhacophoridae | Planam entre árvores com membranas entre os dedos. | frog
+      a Sapos-de-barriga-de-fogo | Bombinatoridae | Barriga colorida que mostram quando ameaçados. | frog
+      a Rãs-de-cauda | Ascaphidae | Rãs de riachos frios da América do Norte. | frog
+     o Salamandras e tritões | Caudata | Anfíbios com cauda e quatro patas curtas. | sala
+      e Salamandra-de-fogo | Salamandra salamandra
+      e Tritões | Pleurodelinae
+      e Axolote | Ambystoma mexicanum
+      e Salamandra-gigante | Andrias
+      e Salamandras sem pulmão | Plethodontidae
+      e Proteu | Proteus anguinus
+      e Sirenas | Sirenidae
+     o Cecílias | Gymnophiona | Cobras-cegas anfíbias: sem patas, vivem enterradas. | worm
+    c Répteis | Reptilia | Pele com escamas e ovos com casca. Pela evolução, as aves também são répteis: descendem dos dinossauros. | lizard
+     o Tartarugas, jabutis e cágados | Testudines | Répteis com casco. Tartarugas vivem no mar, jabutis em terra e cágados em água doce. | turtle
+      a Tartarugas-marinhas | Chelonioidea | Patas em forma de nadadeira; as fêmeas voltam à praia onde nasceram para desovar. | turtle
+       e Tartaruga-verde | Chelonia mydas
+       e Tartaruga-de-pente | Eretmochelys imbricata
+       e Tartaruga-cabeçuda | Caretta caretta
+       e Tartaruga-oliva | Lepidochelys olivacea
+       e Tartaruga-de-couro | Dermochelys coriacea
+      a Jabutis | Testudinidae | Tartarugas terrestres de casco alto e patas como colunas. | turtle
+       e Jabuti-piranga | Chelonoidis carbonarius
+       e Jabuti-tinga | Chelonoidis denticulatus
+       e Tartaruga-gigante-de-galápagos | Chelonoidis niger
+       e Tartaruga-gigante-de-aldabra | Aldabrachelys gigantea
+       e Jabuti-africano | Centrochelys sulcata
+      a Cágados | Chelidae | De água doce, recolhem o pescoço de lado, dobrando-o sob o casco. | turtle
+       e Cágado-de-barbicha | Phrynops geoffroanus
+       e Cágado-pescoço-de-cobra | Hydromedusa
+       e Matamatá | Chelus fimbriata
+      a Tartarugas amazônicas | Podocnemididae | Grandes tartarugas de rios, que desovam nas praias de areia. | turtle
+       e Tartaruga-da-amazônia | Podocnemis expansa
+       e Tracajá | Podocnemis unifilis
+      a Tigres-d'água | Emydidae | Tartarugas de lagos e rios, muito criadas como animais de estimação. | turtle
+       e Tigre-d'água brasileiro | Trachemys dorbigni
+       e Tartaruga-de-orelha-vermelha | Trachemys scripta
+      a Tartarugas-mordedoras | Chelydridae | Mandíbulas fortes; esperam a presa de boca aberta. | turtle
+       e Tartaruga-aligátor | Macrochelys temminckii
+       e Tartaruga-mordedora | Chelydra serpentina
+      a Tartarugas-de-casco-mole | Trionychidae | Casco achatado e coberto de couro, sem placas duras. | turtle
+      a Muçuãs | Kinosternidae | Tartarugas pequenas que fecham o casco com uma "porta". | turtle
+     o Crocodilianos | Crocodylia | Grandes répteis aquáticos e predadores, parentes mais próximos das aves entre os répteis vivos. | croc
+      a Crocodilos | Crocodylidae | Focinho mais fino e dentes à mostra com a boca fechada. Vivem em águas doces e salgadas. | croc
+       e Crocodilo-do-nilo | Crocodylus niloticus
+       e Crocodilo-de-água-salgada | Crocodylus porosus
+       e Crocodilo-americano | Crocodylus acutus
+       e Crocodilo-do-orinoco | Crocodylus intermedius
+       e Crocodilo-anão | Osteolaemus tetraspis
+      a Jacarés e aligátores | Alligatoridae | Focinho largo e arredondado; os dentes de baixo ficam escondidos. | croc
+       e Jacaré-do-papo-amarelo | Caiman latirostris
+       e Jacaré-açu | Melanosuchus niger
+       e Jacaré-do-pantanal | Caiman yacare
+       e Jacaré-tinga | Caiman crocodilus
+       e Jacaré-coroa | Paleosuchus
+       e Aligátor-americano | Alligator mississippiensis
+       e Aligátor-chinês | Alligator sinensis
+      a Gaviais | Gavialidae | Focinho longuíssimo e fino, especializado em pegar peixes. | croc
+       e Gavial | Gavialis gangeticus
+       e Falso-gavial | Tomistoma schlegelii
+     o Lagartos e serpentes | Squamata | Répteis de escamas que trocam de pele. Inclui lagartos, cobras e cobras-de-duas-cabeças. | lizard
+      x Lagartos | Lacertilia | Répteis de quatro patas (quase sempre), pálpebras móveis e cauda que pode se soltar. | lizard
+       a Iguanas | Iguanidae | Lagartos grandes e herbívoros, com crista nas costas. | lizard
+        e Iguana-verde | Iguana iguana
+        e Iguana-marinha | Amblyrhynchus cristatus
+       a Teiús | Teiidae | Lagartos ágeis e de língua bífida, comuns no Brasil. | lizard
+        e Teiú | Salvator merianae
+        e Calango-verde | Ameiva
+       a Lagartixas e geckos | Gekkonidae | Pequenos lagartos que sobem paredes graças a dedos especiais. | lizard
+        e Lagartixa-de-parede | Hemidactylus mabouia
+        e Gecko-tokay | Gekko gecko
+       a Camaleões | Chamaeleonidae | Mudam de cor, movem os olhos separadamente e têm língua projétil. | lizard
+       a Varanos | Varanidae | Lagartos grandes e predadores, como o dragão-de-komodo. | lizard
+        e Dragão-de-komodo | Varanus komodoensis
+        e Varano-do-nilo | Varanus niloticus
+       a Calangos | Tropiduridae | Lagartos pequenos e comuns em pedras e muros da América do Sul. | lizard
+       a Anolis | Dactyloidae | Lagartos de árvores com uma bolsa colorida no pescoço. | lizard
+       a Agamídeos | Agamidae | Lagartos do Velho Mundo, como o dragão-barbudo. | lizard
+        e Dragão-barbudo | Pogona
+        e Lagarto-de-gola | Chlamydosaurus kingii
+        e Diabo-espinhoso | Moloch horridus
+       a Lagartos-chifrudos | Phrynosomatidae | Lagartos achatados e espinhosos dos desertos americanos. | lizard
+       a Monstro-de-gila | Helodermatidae | Um dos poucos lagartos venenosos. | lizard
+       a Escincos | Scincidae | Lagartos de escamas lisas e brilhantes, muitas vezes de patas curtas. | lizard
+       a Basiliscos | Corytophanidae | Correm sobre a água; daí o apelido de lagarto-jesus-cristo. | lizard
+       a Cobras-de-vidro | Anguidae | Lagartos sem patas que parecem cobras. | snake
+       a Lagartos europeus | Lacertidae | Lagartos pequenos e rápidos da Europa e da África. | lizard
+       a Mosassauros (extintos) | Mosasauridae | Enormes lagartos marinhos predadores, da época dos dinossauros. | plesio
+      x Cobras-de-duas-cabeças | Amphisbaenia | Répteis sem patas que vivem enterrados; a cauda parece uma segunda cabeça. | worm
+      x Serpentes | Serpentes | Répteis sem patas que engolem presas inteiras e sentem cheiros com a língua. | snake
+       a Jiboias e sucuris | Boidae | Serpentes que matam por constrição, sem veneno. | snake
+        e Jiboia | Boa constrictor
+        e Sucuri (anaconda) | Eunectes murinus
+        e Salamanta | Epicrates
+        e Periquitamboia | Corallus caninus
+       a Pítons | Pythonidae | Grandes serpentes constritoras da África, Ásia e Austrália. | snake
+        e Píton-reticulada | Malayopython reticulatus
+        e Píton-birmanesa | Python bivittatus
+        e Píton-real | Python regius
+       a Víboras | Viperidae | Peçonhentas, com presas longas que se dobram; muitas têm fossetas que sentem calor. | snake
+        e Jararaca | Bothrops jararaca
+        e Jararacuçu | Bothrops jararacussu
+        e Cascavel | Crotalus
+        e Surucucu-pico-de-jaca | Lachesis muta
+        e Víbora-do-gabão | Bitis gabonica
+        e Víbora-europeia | Vipera
+       a Corais, najas e mambas | Elapidae | Peçonhentas de presas fixas e veneno que age nos nervos. | snake
+        e Coral-verdadeira | Micrurus
+        e Naja | Naja
+        e Cobra-real | Ophiophagus hannah
+        e Mamba-negra | Dendroaspis polylepis
+        e Taipan | Oxyuranus
+        e Serpentes-marinhas | Hydrophiinae
+       a Cobras comuns | Colubridae e Dipsadidae | O maior grupo de serpentes; a maioria é inofensiva para pessoas. | snake
+        e Caninana | Spilotes pullatus
+        e Muçurana | Clelia
+        e Cobra-d'água | Helicops
+        e Falsa-coral | Oxyrhopus
+        e Cobra-cipó | Chironius
+        e Cobra-do-milho | Pantherophis guttatus
+        e Cobra-rei | Lampropeltis
+       a Cobras-cegas | Typhlopidae e Leptotyphlopidae | Serpentes minúsculas e quase cegas que comem formigas e cupins. | worm
+     o Tuatara | Rhynchocephalia | Réptil da Nova Zelândia, último sobrevivente de um grupo da época dos dinossauros. | lizard
+      e Tuatara | Sphenodon punctatus
+     o Dinossauros (extintos) | Dinosauria | Dominaram a terra por mais de 160 milhões de anos. Os não avianos sumiram há 66 milhões de anos; as aves são os dinossauros que restaram. | trex
+      x Primeiros dinossauros | Herrerasauridae e afins | Dinossauros pequenos e ágeis do início da linhagem, vários encontrados no Brasil e na Argentina. | trex
+       e Estauricossauro | Staurikosaurus
+       e Herrerassauro | Herrerasaurus
+       e Eoraptor | Eoraptor
+       e Gnatovorax | Gnathovorax
+      x Terópodes | Theropoda | Dinossauros bípedes, quase todos carnívoros. Deles vieram as aves. | trex
+       a Tiranossaurídeos | Tyrannosauridae | Grandes caçadores de cabeça enorme e braços pequenos. | trex
+        e Tiranossauro | Tyrannosaurus
+        e Tarbossauro | Tarbosaurus
+        e Albertossauro | Albertosaurus
+       a Raptores | Dromaeosauridae | Pequenos e médios, com uma garra curva no pé e, provavelmente, penas. | trex
+        e Velocirraptor | Velociraptor
+        e Deinonico | Deinonychus
+        e Utahraptor | Utahraptor
+        e Microraptor | Microraptor
+       a Espinossaurídeos | Spinosauridae | Focinho de crocodilo e hábitos de pescador. | trex
+        e Espinossauro | Spinosaurus
+        e Barionix | Baryonyx
+        e Irritator (Brasil) | Irritator
+       a Abelissaurídeos | Abelisauridae | Carnívoros de crânio curto e braços minúsculos, comuns na América do Sul. | trex
+        e Carnotauro | Carnotaurus
+        e Majungassauro | Majungasaurus
+        e Picnonemossauro (Brasil) | Pycnonemosaurus
+       a Alossauros e gigantes do sul | Allosauroidea | Grandes predadores, como o giganotossauro, maior que o tiranossauro. | trex
+        e Alossauro | Allosaurus
+        e Giganotossauro | Giganotosaurus
+        e Carcarodontossauro | Carcharodontosaurus
+       a Ceratossauros e dilofossauros | Ceratosauridae e Dilophosauridae | Terópodes antigos, muitos com cristas na cabeça. | trex
+        e Ceratossauro | Ceratosaurus
+        e Dilofossauro | Dilophosaurus
+        e Celófise | Coelophysis
+       a Ornitomimídeos | Ornithomimidae | Dinossauros-avestruz: rápidos, de bico sem dentes. | wader
+        e Galimimo | Gallimimus
+        e Ornitomimo | Ornithomimus
+       a Terizinossauros | Therizinosauria | Terópodes herbívoros com garras enormes nas mãos. | trex
+        e Terizinossauro | Therizinosaurus
+       a Oviraptorossauros | Oviraptorosauria | Bico e crista, chocavam os ovos como as aves. | wader
+        e Oviraptor | Oviraptor
+       a Troodontídeos | Troodontidae | Pequenos, de cérebro grande e olhos voltados para a frente. | trex
+        e Troodonte | Troodon
+       a Compsognatídeos | Compsognathidae | Dinossauros do tamanho de uma galinha. | trex
+        e Compsógnato | Compsognathus
+      x Sauropodomorfos | Sauropodomorpha | Herbívoros gigantes de pescoço e cauda longos: os maiores animais que já andaram na Terra. | sauro
+       a Sauropodomorfos primitivos | Plateosauridae e afins | Os primeiros, ainda pequenos e às vezes bípedes. | sauro
+        e Saturnália (Brasil) | Saturnalia
+        e Plateossauro | Plateosaurus
+       a Diplodocídeos | Diplodocidae | Muito longos e esguios, com cauda em forma de chicote. | sauro
+        e Diplodoco | Diplodocus
+        e Apatossauro | Apatosaurus
+        e Brontossauro | Brontosaurus
+       a Braquiossaurídeos | Brachiosauridae | Patas da frente mais longas, como girafas gigantes. | sauro
+        e Braquiossauro | Brachiosaurus
+        e Girafatitã | Giraffatitan
+       a Titanossauros | Titanosauria | Os gigantes do fim da era dos dinossauros, muito comuns na América do Sul. | sauro
+        e Argentinossauro | Argentinosaurus
+        e Patagotitã | Patagotitan
+        e Dreadnoughtus | Dreadnoughtus
+        e Austroposeidon (Brasil) | Austroposeidon
+       a Mamenquissaurídeos | Mamenchisauridae | Saurópodes chineses com o pescoço mais longo de todos. | sauro
+        e Mamenquissauro | Mamenchisaurus
+      x Ornitísquios | Ornithischia | Herbívoros de bico córneo: os encouraçados, os de chifres e os bico-de-pato. | steg
+       a Estegossauros | Stegosauria | Placas nas costas e espinhos na cauda. | steg
+        e Estegossauro | Stegosaurus
+        e Kentrossauro | Kentrosaurus
+       a Anquilossauros | Ankylosauria | Corpo coberto de armadura; alguns com clava na cauda. | steg
+        e Anquilossauro | Ankylosaurus
+        e Nodossauro | Nodosaurus
+       a Ceratopsídeos | Ceratopsia | Chifres e um grande escudo ósseo atrás da cabeça. | steg
+        e Tricerátopo | Triceratops
+        e Estiracossauro | Styracosaurus
+        e Protocerátopo | Protoceratops
+       a Paquicefalossauros | Pachycephalosauria | Cabeça-dura: crânio grosso em forma de cúpula. | steg
+        e Paquicefalossauro | Pachycephalosaurus
+       a Hadrossauros | Hadrosauridae | Bico-de-pato: herbívoros que viviam em grandes manadas. | steg
+        e Parassaurolofo | Parasaurolophus
+        e Edmontossauro | Edmontosaurus
+        e Maiassaura | Maiasaura
+       a Iguanodontes | Iguanodontia | Herbívoros com um espinho no polegar. | steg
+        e Iguanodonte | Iguanodon
+     o Pterossauros (extintos) | Pterosauria | Répteis voadores com asas de pele presas a um dedo enorme. Não eram dinossauros. | ptero
+      e Pteranodonte | Pteranodon
+      e Quetzalcoatlo | Quetzalcoatlus
+      e Tapejara (Brasil) | Tapejara
+      e Ranforrinco | Rhamphorhynchus
+      e Pterodáctilo | Pterodactylus
+     o Répteis marinhos extintos | Plesiosauria e Ichthyosauria | Plesiossauros e ictiossauros, que dominavam os mares na era dos dinossauros. | plesio
+      e Plesiossauro | Plesiosaurus
+      e Elasmossauro | Elasmosaurus
+      e Liopleurodonte | Liopleurodon
+      e Ictiossauro | Ichthyosaurus
+      e Mesossauro (Brasil e África) | Mesosaurus
+    c Aves | Aves | Penas, bico sem dentes, ovos de casca dura e, quase sempre, voo. São os dinossauros vivos. | bird
+     o Avestruzes | Struthioniformes | As maiores aves vivas; não voam, mas correm até 70 km/h. | wader
+      e Avestruz | Struthio camelus
+     o Emas | Rheiformes | Grandes aves corredoras da América do Sul; o macho choca os ovos. | wader
+      e Ema | Rhea americana
+     o Emus e casuares | Casuariiformes | Grandes aves corredoras da Austrália e da Nova Guiné. | wader
+      e Emu | Dromaius novaehollandiae
+      e Casuar | Casuarius
+     o Quivis | Apterygiformes | Aves noturnas da Nova Zelândia, sem asas visíveis. | bird
+      e Quivi | Apteryx
+     o Moas e aves-elefante (extintas) | Dinornithiformes e Aepyornithiformes | Aves gigantes que não voavam, extintas após a chegada humana. | wader
+      e Moa | Dinornis
+      e Ave-elefante | Aepyornis
+     o Inhambus e macucos | Tinamiformes | Aves de chão das matas sul-americanas, de voo curto. | chick
+     o Patos, gansos e cisnes | Anseriformes | Aves aquáticas de pés com membranas e bico achatado. | duck
+      e Pato | Anas platyrhynchos
+      e Marreca | Dendrocygna
+      e Ganso | Anser
+      e Cisne | Cygnus
+      e Pato-do-mato | Cairina moschata
+      e Tachã | Chauna torquata
+     o Galinhas, perus e codornas | Galliformes | Aves de chão de corpo robusto, ciscadoras. | chick
+      e Galinha | Gallus gallus
+      e Peru | Meleagris
+      e Codorna | Coturnix
+      e Faisão | Phasianus
+      e Pavão | Pavo
+      e Mutum | Crax
+      e Jacu | Penelope
+      e Galinha-d'angola | Numida meleagris
+     o Pombos e rolinhas | Columbiformes | Aves de bico curto que produzem "leite" para os filhotes. | bird
+      e Pombo | Columba livia
+      e Rolinha | Columbina
+      e Juriti | Leptotila
+      e Dodô (extinto) | Raphus cucullatus
+     o Cucos e anus | Cuculiformes | Inclui os anus, que vivem em bandos, e cucos que põem ovos em ninhos alheios. | bird
+      e Anu-preto | Crotophaga ani
+      e Anu-branco | Guira guira
+      e Alma-de-gato | Piaya cayana
+      e Papa-léguas | Geococcyx
+     o Beija-flores e andorinhões | Apodiformes | Mestres do voo: beija-flores pairam no ar e andorinhões quase nunca pousam. | hummer
+      e Beija-flor | Trochilidae
+      e Andorinhão | Apodidae
+     o Bacuraus | Caprimulgiformes | Aves noturnas que caçam insetos em voo, de plumagem camuflada. | bird
+     o Urutaus | Nyctibiiformes | Mães-da-lua: imitam galhos secos de dia. | owl
+     o Saracuras e grous | Gruiformes | Aves de áreas alagadas, de pernas longas ou médias. | wader
+      e Saracura | Aramides
+      e Galinha-d'água | Gallinula
+      e Grou | Grus
+      e Carão | Aramus guarauna
+     o Seriemas | Cariamiformes | Aves corredoras do cerrado, parentes vivos das antigas aves-do-terror. | wader
+      e Seriema | Cariama cristata
+      e Ave-do-terror (extinta) | Phorusrhacidae
+     o Aves de praia e gaivotas | Charadriiformes | Aves de litoral e banhados: gaivotas, maçaricos e o quero-quero. | wader
+      e Quero-quero | Vanellus chilensis
+      e Gaivota | Larus
+      e Trinta-réis | Sterninae
+      e Maçarico | Scolopacidae
+      e Jaçanã | Jacana jacana
+      e Papagaio-do-mar | Fratercula
+      e Talha-mar | Rynchops niger
+     o Pinguins | Sphenisciformes | Aves que não voam, mas "voam" debaixo d'água; vivem no hemisfério sul. | peng
+      e Pinguim-imperador | Aptenodytes forsteri
+      e Pinguim-de-magalhães | Spheniscus magellanicus
+      e Pinguim-de-adélia | Pygoscelis adeliae
+     o Albatrozes e petréis | Procellariiformes | Aves do alto-mar; o albatroz tem a maior envergadura entre as aves. | gull
+      e Albatroz | Diomedea
+      e Petrel | Procellaria
+     o Mergulhões | Podicipediformes | Aves mergulhadoras de lagos, com pés lobados. | duck
+     o Flamingos | Phoenicopteriformes | Aves rosadas que filtram alimento de cabeça para baixo. | wader
+      e Flamingo | Phoenicopterus
+     o Cegonhas | Ciconiiformes | Aves grandes de pernas e bico longos, como o tuiuiú. | wader
+      e Tuiuiú | Jabiru mycteria
+      e Cegonha-branca | Ciconia ciconia
+      e Cabeça-seca | Mycteria americana
+     o Garças, pelicanos e íbis | Pelecaniformes | Aves aquáticas: garças pescadoras, pelicanos e o guará vermelho. | wader
+      e Garça | Ardea
+      e Socó | Butorides
+      e Pelicano | Pelecanus
+      e Guará | Eudocimus ruber
+      e Colhereiro | Platalea ajaja
+      e Bico-de-sapato | Balaeniceps rex
+     o Atobás, fragatas e biguás | Suliformes | Aves marinhas pescadoras que mergulham ou roubam peixes de outras. | gull
+      e Atobá | Sula
+      e Fragata | Fregata
+      e Biguá | Nannopterum
+      e Biguatinga | Anhinga anhinga
+     o Gaviões, águias e urubus | Accipitriformes | Aves de rapina de visão aguçada, bico curvo e garras fortes. | raptor
+      e Harpia (gavião-real) | Harpia harpyja
+      e Águia-real | Aquila chrysaetos
+      e Águia-careca | Haliaeetus leucocephalus
+      e Gavião | Accipiter
+      e Abutre | Gyps
+      e Águia-pescadora | Pandion haliaetus
+      e Secretário | Sagittarius serpentarius
+      e Urubu | Coragyps atratus
+      e Urubu-rei | Sarcoramphus papa
+      e Condor-dos-andes | Vultur gryphus
+     o Falcões e carcarás | Falconiformes | Rapinantes velozes; o falcão-peregrino é o animal mais rápido do mundo em mergulho. | raptor
+      e Falcão-peregrino | Falco peregrinus
+      e Carcará | Caracara plancus
+      e Quiriquiri | Falco sparverius
+     o Corujas | Strigiformes | Rapinantes noturnas de voo silencioso e audição apuradíssima. | owl
+      e Coruja-buraqueira | Athene cunicularia
+      e Suindara (coruja-de-igreja) | Tyto furcata
+      e Jacurutu | Bubo virginianus
+      e Coruja-das-neves | Bubo scandiacus
+      e Murucututu | Pulsatrix
+      e Caburé | Glaucidium
+     o Surucuás | Trogoniformes | Aves coloridas de florestas tropicais, como o quetzal. | bird
+      e Surucuá | Trogon
+      e Quetzal | Pharomachrus
+     o Martins-pescadores | Coraciiformes | Aves de bico forte; muitas mergulham para pescar. | bird
+      e Martim-pescador | Alcedinidae
+      e Udu | Momotidae
+      e Abelharuco | Meropidae
+     o Calaus e poupas | Bucerotiformes | Aves africanas e asiáticas; os calaus têm um capacete sobre o bico. | toucan
+      e Calau | Bucerotidae
+      e Poupa | Upupa
+     o Tucanos e pica-paus | Piciformes | Pés com dois dedos para frente e dois para trás. | toucan
+      e Tucano | Ramphastos
+      e Araçari | Pteroglossus
+      e Pica-pau | Picidae
+      e Ariramba | Galbulidae
+     o Papagaios, araras e periquitos | Psittaciformes | Bico curvo e forte, pés que seguram comida e grande inteligência. | parrot
+      e Arara | Ara
+      e Arara-azul | Anodorhynchus hyacinthinus
+      e Ararinha-azul | Cyanopsitta spixii
+      e Papagaio | Amazona
+      e Periquito | Brotogeris
+      e Periquito-australiano | Melopsittacus undulatus
+      e Calopsita | Nymphicus hollandicus
+      e Cacatua | Cacatuidae
+      e Maritaca | Pionus
+      e Kakapo | Strigops habroptilus
+     o Pássaros | Passeriformes | Aves que pousam em galhos e muitas que cantam. São mais da metade de todas as aves. | bird
+      e Bem-te-vi | Pitangus sulphuratus
+      e João-de-barro | Furnarius rufus
+      e Sabiá | Turdus
+      e Pardal | Passer domesticus
+      e Canário-da-terra | Sicalis flaveola
+      e Canário-do-reino | Serinus canaria
+      e Sanhaço | Thraupis
+      e Saíras | Tangara
+      e Tico-tico | Zonotrichia capensis
+      e Andorinha | Hirundinidae
+      e Corvos e gralhas | Corvus
+      e Gralha-azul | Cyanocorax caeruleus
+      e Uirapuru | Cyphorhinus
+      e Tangarás | Pipridae
+      e Araponga | Procnias
+      e Galo-da-serra | Rupicola
+      e Graúna | Gnorimopsar chopi
+      e Curió | Sporophila angolensis
+      e Coleirinho | Sporophila caerulescens
+      e Cambacica | Coereba flaveola
+      e Tesourinha | Tyrannus savana
+      e Rouxinol | Luscinia
+      e Melro | Turdus merula
+      e Estorninho | Sturnus
+      e Chapim | Paridae
+      e Ave-do-paraíso | Paradisaeidae
+      e Ave-lira | Menura
+      e Cotovia | Alaudidae
+      e Tecelão | Ploceidae
+      e Pintassilgo | Spinus
+      e Mandarim | Taeniopygia
+    c Mamíferos | Mammalia | Pelos e glândulas que produzem leite para os filhotes. Quase todos nascem já formados. | quad
+     x Monotremados | Monotremata | Os únicos mamíferos que botam ovos, da Austrália e Nova Guiné. | platy
+      e Ornitorrinco | Ornithorhynchus anatinus
+      e Équidna | Tachyglossidae
+     x Marsupiais | Marsupialia | Filhotes nascem minúsculos e terminam de se desenvolver na bolsa da mãe. | kanga
+      o Cangurus, coalas e vombates | Diprotodontia | Marsupiais australianos, na maioria herbívoros. | kanga
+       e Canguru | Macropus
+       e Canguru-arborícola | Dendrolagus
+       e Wallaby | Notamacropus
+       e Coala | Phascolarctos cinereus
+       e Vombate | Vombatidae
+       e Petauro-do-açúcar | Petaurus breviceps
+      o Gambás e cuícas | Didelphimorphia | Marsupiais das Américas; o gambá se finge de morto quando ameaçado. | mouse
+       e Gambá (saruê) | Didelphis
+       e Cuíca | Marmosa
+       e Cuíca-d'água | Chironectes minimus
+      o Diabo-da-tasmânia e afins | Dasyuromorphia | Marsupiais carnívoros da Austrália. | dog
+       e Diabo-da-tasmânia | Sarcophilus harrisii
+       e Quoll | Dasyurus
+       e Numbat | Myrmecobius fasciatus
+       e Tigre-da-tasmânia (extinto) | Thylacinus cynocephalus
+      o Bandicoots | Peramelemorphia | Marsupiais de focinho longo que cavam atrás de insetos. | mouse
+      o Toupeiras-marsupiais | Notoryctemorphia | Marsupiais cegos que "nadam" na areia do deserto australiano. | mouse
+      o Ratos-marsupiais dos Andes | Paucituberculata | Pequenos marsupiais das florestas frias dos Andes. | mouse
+      o Monito-del-monte | Microbiotheria | Um pequeno marsupial do Chile, parente dos australianos. | mouse
+     x Placentários | Placentalia | Filhotes se desenvolvem dentro da mãe, nutridos pela placenta. A maioria dos mamíferos. | quad
+      o Tamanduás e preguiças | Pilosa | Mamíferos sul-americanos: tamanduás sem dentes e preguiças lentíssimas. | anteater
+       e Tamanduá-bandeira | Myrmecophaga tridactyla
+       e Tamanduá-mirim | Tamandua tetradactyla
+       e Tamanduaí | Cyclopes
+       e Preguiça-de-três-dedos | Bradypus
+       e Preguiça-de-dois-dedos | Choloepus
+       e Preguiça-gigante (extinta) | Megatherium
+      o Tatus | Cingulata | Mamíferos com uma armadura de placas ósseas. | armad
+       e Tatu-galinha | Dasypus novemcinctus
+       e Tatu-bola | Tolypeutes
+       e Tatu-canastra | Priodontes maximus
+       e Tatu-peba | Euphractus sexcinctus
+       e Tatu-rosa | Chlamyphorus truncatus
+       e Gliptodonte (extinto) | Glyptodon
+      o Elefantes | Proboscidea | Os maiores animais terrestres vivos, com tromba e presas de marfim. | eleph
+       e Elefante-africano-da-savana | Loxodonta africana
+       e Elefante-africano-da-floresta | Loxodonta cyclotis
+       e Elefante-asiático | Elephas maximus
+       e Mamute (extinto) | Mammuthus
+      o Peixes-boi e dugongos | Sirenia | Mamíferos aquáticos herbívoros, parentes distantes dos elefantes. | seal
+       e Peixe-boi-marinho | Trichechus manatus
+       e Peixe-boi-da-amazônia | Trichechus inunguis
+       e Dugongo | Dugong dugon
+      o Hírax | Hyracoidea | Pequenos mamíferos africanos parecidos com preás, mas parentes dos elefantes. | mouse
+      o Porco-formigueiro | Tubulidentata | O aardvark africano, que cava cupinzeiros com garras fortes. | pig
+      o Musaranhos-elefante | Macroscelidea | Pequenos insetívoros africanos de focinho em tromba. | mouse
+      o Tenrecs e toupeiras-douradas | Afrosoricida | Pequenos mamíferos de Madagascar e da África. | hedge
+      o Primatas | Primates | Mãos que agarram, olhos voltados para a frente e cérebro grande. Inclui os seres humanos. | monkey
+       x Lêmures e lóris | Strepsirrhini | Primatas de focinho úmido; os lêmures só existem em Madagascar. | monkey
+        e Lêmure-de-cauda-anelada | Lemur catta
+        e Aiai | Daubentonia madagascariensis
+        e Sifaka | Propithecus
+        e Lóris | Lorisidae
+        e Gálago | Galagidae
+       x Társios | Tarsiidae | Primatas noturnos do Sudeste Asiático, com olhos enormes. | monkey
+       x Macacos do Novo Mundo | Platyrrhini | Macacos das Américas, de narinas afastadas; muitos têm cauda que agarra. | monkey
+        e Sagui (mico) | Callithrix
+        e Mico-leão-dourado | Leontopithecus rosalia
+        e Macaco-prego | Sapajus
+        e Bugio (guariba) | Alouatta
+        e Macaco-aranha | Ateles
+        e Muriqui | Brachyteles
+        e Macaco-de-cheiro | Saimiri
+        e Uacari | Cacajao
+        e Zogue-zogue | Plecturocebus
+        e Macaco-da-noite | Aotus
+       x Macacos do Velho Mundo | Cercopithecidae | Macacos da África e da Ásia, de narinas voltadas para baixo. | monkey
+        e Babuíno | Papio
+        e Mandril | Mandrillus sphinx
+        e Macaco-rhesus | Macaca mulatta
+        e Macaco-japonês | Macaca fuscata
+        e Macaco-narigudo | Nasalis larvatus
+        e Colobo | Colobus
+        e Macaco-verde | Chlorocebus
+        e Gelada | Theropithecus gelada
+       x Gibões | Hylobatidae | Pequenos símios asiáticos que se balançam pelos galhos. | monkey
+       x Grandes símios | Hominidae | Orangotangos, gorilas, chimpanzés e humanos: sem cauda e muito inteligentes. | monkey
+        e Chimpanzé | Pan troglodytes
+        e Orangotango | Pongo
+        e Gorila | Gorilla
+        e Bonobo | Pan paniscus
+        e Ser humano | Homo sapiens
+        e Neandertal (extinto) | Homo neanderthalensis
+      o Roedores | Rodentia | Dentes da frente que crescem a vida toda. É a ordem de mamíferos com mais espécies. | mouse
+       e Capivara | Hydrochoerus hydrochaeris
+       e Paca | Cuniculus paca
+       e Cutia | Dasyprocta
+       e Preá | Cavia aperea
+       e Porquinho-da-índia | Cavia porcellus
+       e Mocó | Kerodon rupestris
+       e Chinchila | Chinchilla
+       e Ouriço-cacheiro | Coendou
+       e Porco-espinho | Hystrix
+       e Castor | Castor
+       e Esquilo (serelepe) | Sciurus
+       e Esquilo-voador | Pteromyini
+       e Marmota | Marmota
+       e Cão-da-pradaria | Cynomys
+       e Ratazana | Rattus norvegicus
+       e Rato-de-telhado | Rattus rattus
+       e Camundongo | Mus musculus
+       e Hamster | Cricetinae
+       e Gerbil | Gerbillinae
+       e Lemingue | Lemmini
+       e Rato-toupeira-pelado | Heterocephalus glaber
+       e Ratão-do-banhado | Myocastor coypus
+       e Rato-canguru | Dipodomys
+       e Jerboa | Dipodidae
+       e Arganaz | Gliridae
+      o Coelhos e lebres | Lagomorpha | Orelhas longas e dois pares de dentes da frente em cima. | rabbit
+       e Coelho | Oryctolagus cuniculus
+       e Tapiti | Sylvilagus
+       e Lebre | Lepus
+       e Pika | Ochotona
+      o Colugos | Dermoptera | Lêmures-voadores: planam com uma membrana entre as patas. | bat
+      o Musaranhos-arborícolas | Scandentia | Pequenos mamíferos asiáticos parecidos com esquilos. | mouse
+      o Ouriços, toupeiras e musaranhos | Eulipotyphla | Pequenos mamíferos que comem insetos e minhocas. | hedge
+       e Ouriço | Erinaceus
+       e Toupeira | Talpa
+       e Toupeira-nariz-de-estrela | Condylura cristata
+       e Musaranho | Soricidae
+       e Solenodonte | Solenodon
+      o Morcegos | Chiroptera | Os únicos mamíferos que voam de verdade; muitos se orientam pelo eco. | bat
+       e Raposa-voadora | Pteropus
+       e Morcego-vampiro | Desmodus rotundus
+       e Morcego-frugívoro | Artibeus
+       e Morcego-beija-flor | Glossophaga
+       e Morcego-pescador | Noctilio
+       e Morcego-ferradura | Rhinolophus
+       e Morcego-de-cauda-livre | Molossidae
+       e Morcegos-vespertílios | Vespertilionidae
+      o Pangolins | Pholidota | Cobertos de escamas, enrolam-se como bola; comem formigas. | armad
+      o Carnívoros | Carnivora | Mamíferos com dentes cortantes para comer carne, embora alguns sejam onívoros. | cat
+       a Felinos | Felidae | Caçadores de emboscada, com garras retráteis e visão noturna. | cat
+        e Leão | Panthera leo
+        e Tigre | Panthera tigris
+        e Onça-pintada | Panthera onca
+        e Leopardo | Panthera pardus
+        e Leopardo-das-neves | Panthera uncia
+        e Pantera-nebulosa | Neofelis nebulosa
+        e Guepardo (chita) | Acinonyx jubatus
+        e Onça-parda (puma) | Puma concolor
+        e Jaguatirica | Leopardus pardalis
+        e Gato-maracajá | Leopardus wiedii
+        e Gato-do-mato | Leopardus guttulus
+        e Gato-mourisco | Herpailurus yagouaroundi
+        e Gato-palheiro | Leopardus colocola
+        e Lince | Lynx
+        e Caracal | Caracal caracal
+        e Serval | Leptailurus serval
+        e Gato-selvagem | Felis silvestris
+        e Gato-doméstico | Felis catus
+        e Tigre-dentes-de-sabre (extinto) | Smilodon
+       a Canídeos | Canidae | Lobos, cães e raposas: corredores de resistência, muitos caçam em grupo. | dog
+        e Lobo-cinzento | Canis lupus
+        e Cachorro (cão doméstico) | Canis familiaris
+        e Coiote | Canis latrans
+        e Chacal | Lupulella
+        e Dingo | Canis dingo
+        e Lobo-guará | Chrysocyon brachyurus
+        e Cachorro-do-mato | Cerdocyon thous
+        e Cachorro-vinagre | Speothos venaticus
+        e Graxaim | Lycalopex
+        e Raposa-vermelha | Vulpes vulpes
+        e Raposa-do-ártico | Vulpes lagopus
+        e Feneco | Vulpes zerda
+        e Mabeco | Lycaon pictus
+        e Dhole | Cuon alpinus
+        e Cão-guaxinim | Nyctereutes procyonoides
+       a Ursos | Ursidae | Grandes e fortes, a maioria onívora. | bear
+        e Urso-pardo | Ursus arctos
+        e Urso-polar | Ursus maritimus
+        e Urso-negro-americano | Ursus americanus
+        e Urso-negro-asiático | Ursus thibetanus
+        e Urso-de-óculos | Tremarctos ornatus
+        e Panda-gigante | Ailuropoda melanoleuca
+        e Urso-malaio | Helarctos malayanus
+        e Urso-beiçudo | Melursus ursinus
+       a Panda-vermelho | Ailuridae | Pequeno, de cauda anelada; único da sua família. | bear
+        e Panda-vermelho | Ailurus fulgens
+       a Hienas | Hyaenidae | Mordida fortíssima; caçam e também aproveitam carcaças. | dog
+        e Hiena-malhada | Crocuta crocuta
+        e Hiena-listrada | Hyaena hyaena
+        e Hiena-marrom | Parahyaena brunnea
+        e Lobo-da-terra | Proteles cristatus
+       a Mustelídeos | Mustelidae | Lontras, furões e texugos: corpo alongado e patas curtas. | otter
+        e Ariranha | Pteronura brasiliensis
+        e Lontra | Lontra longicaudis
+        e Lontra-marinha | Enhydra lutris
+        e Irara | Eira barbara
+        e Furão-doméstico | Mustela furo
+        e Furão-pequeno | Galictis cuja
+        e Doninha | Mustela nivalis
+        e Arminho | Mustela erminea
+        e Texugo | Meles meles
+        e Texugo-do-mel | Mellivora capensis
+        e Carcaju | Gulo gulo
+        e Marta e zibelina | Martes
+        e Visão | Neogale vison
+       a Cangambás | Mephitidae | Soltam um jato malcheiroso para se defender. | otter
+        e Jaratataca | Conepatus
+        e Cangambá-listrado | Mephitis mephitis
+       a Quatis e guaxinins | Procyonidae | Onívoros das Américas, de cauda anelada e mãos habilidosas. | otter
+        e Quati | Nasua nasua
+        e Mão-pelada | Procyon cancrivorus
+        e Guaxinim | Procyon lotor
+        e Jupará | Potos flavus
+       a Mangustos | Herpestidae | Pequenos carnívoros ágeis da África e da Ásia, famosos por enfrentar cobras. | otter
+        e Mangusto | Herpestes
+        e Suricato | Suricata suricatta
+       a Civetas e genetas | Viverridae | Carnívoros esguios da África e Ásia, de cauda longa. | otter
+       a Fossa | Eupleridae | Predador de Madagascar parecido com um puma pequeno. | cat
+        e Fossa | Cryptoprocta ferox
+       a Focas | Phocidae | Mamíferos marinhos sem orelhas externas, que se arrastam em terra. | seal
+        e Foca-comum | Phoca vitulina
+        e Elefante-marinho | Mirounga
+        e Foca-leopardo | Hydrurga leptonyx
+        e Foca-monge | Monachus
+        e Foca-de-weddell | Leptonychotes weddellii
+       a Leões-marinhos e lobos-marinhos | Otariidae | Têm orelhinhas e "andam" em terra com as nadadeiras. | seal
+        e Leão-marinho | Otaria flavescens
+        e Lobo-marinho | Arctocephalus
+       a Morsa | Odobenidae | Grande mamífero do Ártico com presas longas. | seal
+        e Morsa | Odobenus rosmarus
+      o Cavalos, antas e rinocerontes | Perissodactyla | Herbívoros com número ímpar de dedos nos cascos. | horse
+       e Cavalo | Equus caballus
+       e Jumento (burro) | Equus asinus
+       e Zebra | Equus quagga
+       e Cavalo-de-przewalski | Equus ferus przewalskii
+       e Anta | Tapirus
+       e Rinoceronte-branco | Ceratotherium simum
+       e Rinoceronte-negro | Diceros bicornis
+       e Rinoceronte-indiano | Rhinoceros unicornis
+       e Rinoceronte-de-sumatra | Dicerorhinus sumatrensis
+      o Bois, porcos, cervos e baleias | Artiodactyla | Número par de dedos nos cascos. As baleias e os golfinhos também pertencem a este grupo. | cow
+       x Porcos e queixadas | Suina | Focinho achatado para fuçar o chão; onívoros. | pig
+        e Porco e javali | Sus scrofa
+        e Javali-africano | Phacochoerus
+        e Babirussa | Babyrousa
+        e Queixada | Tayassu pecari
+        e Cateto | Dicotyles tajacu
+       x Camelos e lhamas | Camelidae | Adaptados a desertos e montanhas, andam sobre almofadas nos pés. | camel
+        e Camelo | Camelus bactrianus
+        e Dromedário | Camelus dromedarius
+        e Lhama | Lama glama
+        e Alpaca | Vicugna pacos
+        e Guanaco | Lama guanicoe
+        e Vicunha | Vicugna vicugna
+       x Hipopótamos | Hippopotamidae | Passam o dia na água; são os parentes vivos mais próximos das baleias. | pig
+        e Hipopótamo | Hippopotamus amphibius
+        e Hipopótamo-pigmeu | Choeropsis liberiensis
+       x Girafas e ocapi | Giraffidae | Os animais mais altos do mundo e seu primo da floresta, o ocapi. | giraffe
+        e Girafa | Giraffa
+        e Ocapi | Okapia johnstoni
+       x Cervos e veados | Cervidae | Os machos têm galhadas que caem e crescem de novo todo ano. | deer
+        e Veado-campeiro | Ozotoceros bezoarticus
+        e Veado-mateiro | Mazama americana
+        e Cervo-do-pantanal | Blastocerus dichotomus
+        e Alce | Alces alces
+        e Rena (caribu) | Rangifer tarandus
+        e Cervo-vermelho | Cervus elaphus
+        e Veado-de-cauda-branca | Odocoileus virginianus
+        e Pudu | Pudu
+        e Muntíaco | Muntiacus
+       x Bois, cabras e antílopes | Bovidae | Ruminantes com chifres permanentes; inclui quase todo o gado doméstico. | cow
+        e Boi (gado europeu) | Bos taurus
+        e Zebu (nelore) | Bos indicus
+        e Búfalo-asiático | Bubalus bubalis
+        e Búfalo-africano | Syncerus caffer
+        e Bisão | Bison
+        e Iaque | Bos grunniens
+        e Cabra (bode) | Capra hircus
+        e Íbex | Capra ibex
+        e Ovelha (carneiro) | Ovis aries
+        e Muflão | Ovis gmelini
+        e Boi-almiscarado | Ovibos moschatus
+        e Gnu | Connochaetes
+        e Impala | Aepyceros melampus
+        e Gazela | Gazella
+        e Órix | Oryx
+        e Elande | Taurotragus oryx
+        e Cudo | Tragelaphus strepsiceros
+        e Springbok | Antidorcas marsupialis
+        e Camurça | Rupicapra
+       x Antilocapra | Antilocapridae | Parece um antílope, mas é o único sobrevivente de um grupo americano. | deer
+        e Antilocapra | Antilocapra americana
+       x Cervos-ratos | Tragulidae | Pequenos ruminantes sem chifres das florestas da Ásia e África. | deer
+       x Baleias e golfinhos | Cetacea | Mamíferos totalmente aquáticos que respiram ar pelo espiráculo no alto da cabeça. | whale
+        x Baleias de barbatanas | Mysticeti | Sem dentes: filtram krill e peixinhos com barbatanas de queratina. | whale
+         e Baleia-jubarte | Megaptera novaeangliae
+         e Baleia-azul | Balaenoptera musculus
+         e Baleia-franca | Eubalaena
+         e Baleia-da-groenlândia | Balaena mysticetus
+         e Baleia-fin | Balaenoptera physalus
+         e Baleia-minke | Balaenoptera acutorostrata
+         e Baleia-cinzenta | Eschrichtius robustus
+        x Baleias dentadas e golfinhos | Odontoceti | Têm dentes e caçam usando o eco, como sonar. | dolph
+         e Golfinho-nariz-de-garrafa | Tursiops truncatus
+         e Cachalote | Physeter macrocephalus
+         e Orca | Orcinus orca
+         e Golfinho-rotador | Stenella longirostris
+         e Boto-cor-de-rosa | Inia geoffrensis
+         e Tucuxi | Sotalia fluviatilis
+         e Toninha | Pontoporia blainvillei
+         e Botos (porpoises) | Phocoenidae
+         e Beluga | Delphinapterus leucas
+         e Narval | Monodon monoceros
+         e Baleia-piloto | Globicephala
+         e Baleias-bicudas | Ziphiidae
+ r Plantas | Plantae | Seres que fazem fotossíntese: produzem o próprio alimento com luz e liberam oxigênio. Aqui incluídas também as algas verdes e vermelhas. | tree
+  x Glaucófitas | Glaucophyta | Algas microscópicas de água doce que guardam traços das antigas cianobactérias. | flag
+  x Algas vermelhas | Rhodophyta | Algas marinhas avermelhadas, de onde vêm o nori do sushi e o ágar. | alga
+   e Nori | Pyropia
+   e Gracilária (ágar) | Gracilaria
+   e Algas calcárias | Corallinales
+  x Algas verdes | Chlorophyta | Algas de mares e lagos, de microscópicas a folhosas como a alface-do-mar. | alga
+   e Alface-do-mar | Ulva
+   e Chlorella | Chlorella
+   e Volvox | Volvox
+   e Clamidomonas | Chlamydomonas
+  x Carófitas | Charophyta | Algas de água doce que são as parentes mais próximas das plantas terrestres. | alga
+   e Chara | Chara
+   e Espirogira | Spirogyra
+   e Desmídias | Desmidiales
+  f Hepáticas | Marchantiophyta | Plantas pequenas e achatadas, sem vasos, que vivem em lugares úmidos. | moss
+  f Antóceros | Anthocerotophyta | Plantinhas sem vasos com estruturas em forma de chifre. | moss
+  f Musgos | Bryophyta | Tapetes verdes de lugares úmidos, sem flores nem sementes; reproduzem-se por esporos. | moss
+   e Esfagno | Sphagnum
+   e Musgo-capilar | Polytrichum
+  f Licófitas | Lycopodiophyta | As plantas com vasos mais antigas ainda vivas, de folhas pequeninas. | fern
+   e Licopódios | Lycopodium
+   e Selaginelas | Selaginella
+   e Isoetes | Isoetes
+  f Samambaias e cavalinhas | Polypodiopsida | Plantas com vasos mas sem sementes; reproduzem-se por esporos sob as folhas. | fern
+   e Samambaia | Polypodiales
+   e Avenca | Adiantum
+   e Chifre-de-veado | Platycerium
+   e Xaxim | Dicksonia
+   e Samambaia-arborescente | Cyathea
+   e Cavalinha | Equisetum
+   e Salvínia | Salvinia
+   e Azola | Azolla
+   e Psiloto | Psilotum
+  x Gimnospermas | Gymnospermae | Plantas com sementes "nuas", sem fruto, geralmente em pinhas. | conifer
+   f Coníferas | Pinophyta | Árvores de folhas em agulha ou escama e sementes em cones. | conifer
+    e Pinheiro | Pinus
+    e Araucária | Araucaria angustifolia
+    e Sequoia | Sequoia sempervirens
+    e Sequoia-gigante | Sequoiadendron giganteum
+    e Cipreste | Cupressus
+    e Abeto | Abies
+    e Espruce | Picea
+    e Cedro-do-líbano | Cedrus
+    e Lariço | Larix
+    e Teixo | Taxus
+    e Zimbro | Juniperus
+    e Pinheiro-bravo | Podocarpus
+   f Cicas | Cycadophyta | Plantas antigas que parecem palmeiras, da época dos dinossauros. | palm
+   f Ginkgo | Ginkgophyta | Uma única espécie viva, de folhas em leque: um fóssil vivo. | leaf
+    e Ginkgo | Ginkgo biloba
+   f Gnetófitas | Gnetophyta | Grupo pequeno e estranho, como a welwitschia do deserto da Namíbia. | leaf
+    e Welwitschia | Welwitschia mirabilis
+    e Éfedra | Ephedra
+    e Gneto | Gnetum
+  x Angiospermas | Magnoliophyta | Plantas com flores e frutos. São cerca de 90% das plantas da Terra. | flower
+   x Angiospermas antigas | Nymphaeales e afins | As linhagens mais antigas de plantas com flor, como as ninfeias. | flower
+    e Amborela | Amborella trichopoda
+    e Vitória-régia | Victoria amazonica
+    e Ninfeia | Nymphaea
+    e Anis-estrelado | Illicium verum
+   x Magnoliídeas | Magnoliidae | Plantas de flores antigas e muitas aromáticas: abacate, canela, pimenta. | tree
+    e Magnólia | Magnolia
+    e Abacateiro | Persea americana
+    e Caneleira | Cinnamomum
+    e Louro | Laurus nobilis
+    e Pimenta-do-reino | Piper nigrum
+    e Graviola, pinha e araticum | Annona
+    e Noz-moscada | Myristica fragrans
+   x Monocotiledôneas | Monocotyledoneae | Folhas de nervuras paralelas e flores em partes de três: gramíneas, palmeiras e orquídeas. | grass
+    a Gramíneas | Poaceae | Capins e cereais: a base da alimentação humana. | grass
+     e Arroz | Oryza sativa
+     e Trigo | Triticum
+     e Milho | Zea mays
+     e Cevada | Hordeum vulgare
+     e Aveia | Avena sativa
+     e Centeio | Secale cereale
+     e Sorgo | Sorghum
+     e Cana-de-açúcar | Saccharum
+     e Bambu | Bambusoideae
+     e Capim e grama | Poaceae
+    a Palmeiras | Arecaceae | Troncos sem galhos e folhas grandes em leque ou pena. | palm
+     e Coqueiro | Cocos nucifera
+     e Açaizeiro | Euterpe oleracea
+     e Palmito-juçara | Euterpe edulis
+     e Tamareira | Phoenix dactylifera
+     e Dendezeiro | Elaeis guineensis
+     e Carnaúba | Copernicia prunifera
+     e Buriti | Mauritia flexuosa
+     e Babaçu | Attalea speciosa
+     e Pupunha | Bactris gasipaes
+    a Orquídeas | Orchidaceae | Uma das maiores famílias de plantas, de flores elaboradas. | orchid
+     e Baunilha | Vanilla
+     e Catleia | Cattleya
+     e Orquídea-borboleta | Phalaenopsis
+     e Chuva-de-ouro | Oncidium
+     e Sapatinho | Paphiopedilum
+    a Bromélias | Bromeliaceae | Plantas das Américas, muitas acumulam água entre as folhas. | brom
+     e Abacaxi | Ananas comosus
+     e Barba-de-velho | Tillandsia usneoides
+     e Bromélia-tanque | Aechmea
+    a Bananeiras | Musaceae | Plantas gigantes de "tronco" feito de folhas enroladas. | banana
+     e Bananeira | Musa
+    a Helicônias | Heliconiaceae | Flores vistosas em forma de bico, visitadas por beija-flores. | flower
+    a Gengibre e cúrcuma | Zingiberaceae | Plantas de raízes aromáticas usadas como tempero. | leaf
+    a Lírios e tulipas | Liliaceae | Flores grandes que nascem de bulbos. | tulip
+     e Lírio | Lilium
+     e Tulipa | Tulipa
+    a Cebola, alho e amarílis | Amaryllidaceae | Plantas de bulbo, muitas usadas como tempero. | onion
+     e Cebola | Allium cepa
+     e Alho | Allium sativum
+     e Alho-poró | Allium ampeloprasum
+     e Amarílis | Hippeastrum
+     e Narciso | Narcissus
+    a Babosas | Asphodelaceae | Suculentas de folhas carnudas, como a babosa (aloe). | aloe
+     e Babosa | Aloe vera
+    a Agaves e aspargos | Asparagaceae | Inclui o sisal, a iúca, o aspargo e a espada-de-são-jorge. | aloe
+     e Agave e sisal | Agave
+     e Aspargo | Asparagus officinalis
+     e Iúca | Yucca
+     e Espada-de-são-jorge | Dracaena trifasciata
+    a Íris | Iridaceae | Flores ornamentais como o gladíolo e o açafrão. | tulip
+    a Aráceas | Araceae | Antúrios, costelas-de-adão e taiobas, com flores numa espiga. | leaf
+     e Antúrio | Anthurium
+     e Costela-de-adão | Monstera deliciosa
+     e Copo-de-leite | Zantedeschia
+     e Taioba | Xanthosoma
+     e Inhame-taro | Colocasia esculenta
+     e Lentilha-d'água | Lemna
+     e Jarro-titã | Amorphophallus titanum
+    a Aguapés | Pontederiaceae | Plantas que flutuam em rios e lagos. | leaf
+    a Papiro e tiririca | Cyperaceae | Parecem capins, mas têm caule triangular. | grass
+    a Taboas | Typhaceae | Plantas de brejo com espigas marrons. | grass
+    a Carás | Dioscoreaceae | Trepadeiras com tubérculos comestíveis. | leaf
+   x Eudicotiledôneas | Eudicotyledoneae | Folhas de nervuras em rede: a maioria das árvores, flores, frutas e verduras. | flower
+    a Leguminosas | Fabaceae | Frutos em vagem e raízes que fixam nitrogênio no solo. | bean
+     e Feijão | Phaseolus vulgaris
+     e Soja | Glycine max
+     e Ervilha | Pisum sativum
+     e Lentilha | Lens culinaris
+     e Grão-de-bico | Cicer arietinum
+     e Amendoim | Arachis hypogaea
+     e Pau-brasil | Paubrasilia echinata
+     e Acácia | Acacia
+     e Ingá | Inga
+     e Jatobá | Hymenaea courbaril
+     e Dormideira | Mimosa pudica
+     e Alfafa | Medicago sativa
+     e Trevo | Trifolium
+     e Tamarindo | Tamarindus indica
+     e Flamboyant | Delonix regia
+    a Rosáceas | Rosaceae | Rosas e muitas frutas: maçã, pera, morango, pêssego e cereja. | fruit
+     e Roseira | Rosa
+     e Macieira | Malus domestica
+     e Pereira | Pyrus
+     e Morangueiro | Fragaria
+     e Pessegueiro e ameixeira | Prunus
+     e Cerejeira | Prunus avium
+     e Amendoeira | Prunus dulcis
+     e Framboesa e amora-preta | Rubus
+     e Nespereira | Eriobotrya japonica
+    a Cactos | Cactaceae | Plantas das Américas que guardam água no caule; as folhas viraram espinhos. | cactus
+     e Mandacaru | Cereus jamacaru
+     e Xique-xique | Pilosocereus
+     e Coroa-de-frade | Melocactus
+     e Saguaro | Carnegiea gigantea
+     e Palma | Opuntia
+     e Pitaia | Selenicereus
+     e Flor-de-maio | Schlumbergera
+    a Mirtáceas | Myrtaceae | Árvores de frutas brasileiras e do eucalipto. | tree
+     e Eucalipto | Eucalyptus
+     e Goiabeira | Psidium guajava
+     e Jabuticabeira | Plinia cauliflora
+     e Pitangueira | Eugenia uniflora
+     e Cravo-da-índia | Syzygium aromaticum
+     e Jambeiro | Syzygium malaccense
+    a Cítricos e arrudas | Rutaceae | Laranjas, limões e plantas de cheiro forte. | fruit
+     e Laranjeira | Citrus sinensis
+     e Limoeiro | Citrus limon
+     e Tangerineira | Citrus reticulata
+     e Arruda | Ruta graveolens
+    a Cajueiros e mangueiras | Anacardiaceae | Árvores frutíferas tropicais. | fruit
+     e Cajueiro | Anacardium occidentale
+     e Mangueira | Mangifera indica
+     e Aroeira | Schinus
+     e Pistache | Pistacia vera
+     e Umbuzeiro | Spondias tuberosa
+     e Cajá e seriguela | Spondias
+    a Malváceas | Malvaceae | Cacau, algodão, hibisco e o enorme baobá. | flower
+     e Cacaueiro | Theobroma cacao
+     e Cupuaçu | Theobroma grandiflorum
+     e Algodoeiro | Gossypium
+     e Hibisco | Hibiscus
+     e Baobá | Adansonia
+     e Paineira | Ceiba speciosa
+     e Sumaúma | Ceiba pentandra
+     e Quiabo | Abelmoschus esculentus
+    a Solanáceas | Solanaceae | Tomate, batata, pimentas e também plantas muito tóxicas. | tomato
+     e Tomateiro | Solanum lycopersicum
+     e Batata | Solanum tuberosum
+     e Berinjela | Solanum melongena
+     e Pimenta e pimentão | Capsicum
+     e Tabaco | Nicotiana tabacum
+     e Jurubeba | Solanum paniculatum
+     e Beladona | Atropa belladonna
+     e Petúnia | Petunia
+    a Batata-doce e ipomeias | Convolvulaceae | Trepadeiras de flores em forma de funil. | flower
+     e Batata-doce | Ipomoea batatas
+     e Corda-de-viola | Ipomoea
+    a Rubiáceas | Rubiaceae | A família do café, de flores pequenas e muitas vezes perfumadas. | coffee
+     e Cafeeiro | Coffea
+     e Jenipapo | Genipa americana
+     e Gardênia | Gardenia
+     e Quina | Cinchona
+    a Compostas | Asteraceae | O que parece uma flor é um conjunto de muitas florzinhas: girassol, margarida, alface. | sunf
+     e Girassol | Helianthus annuus
+     e Alface | Lactuca sativa
+     e Margarida | Leucanthemum
+     e Dente-de-leão | Taraxacum
+     e Crisântemo | Chrysanthemum
+     e Camomila | Matricaria chamomilla
+     e Alcachofra | Cynara cardunculus
+     e Estévia | Stevia rebaudiana
+     e Dália | Dahlia
+     e Picão | Bidens pilosa
+    a Hortelãs e afins | Lamiaceae | Ervas aromáticas de caule quadrado. | leaf
+     e Hortelã | Mentha
+     e Manjericão | Ocimum basilicum
+     e Alecrim | Salvia rosmarinus
+     e Lavanda | Lavandula
+     e Orégano | Origanum vulgare
+     e Sálvia | Salvia officinalis
+     e Teca | Tectona grandis
+    a Crucíferas | Brassicaceae | Couve, repolho, brócolis e mostarda: flores com quatro pétalas em cruz. | leaf
+     e Couve, repolho e brócolis | Brassica oleracea
+     e Mostarda | Brassica juncea
+     e Rabanete | Raphanus sativus
+     e Rúcula | Eruca vesicaria
+     e Agrião | Nasturtium officinale
+     e Arabidopsis | Arabidopsis thaliana
+    a Abóboras e melões | Cucurbitaceae | Trepadeiras de frutos grandes e suculentos. | pumpkin
+     e Abóbora | Cucurbita
+     e Melancia | Citrullus lanatus
+     e Melão | Cucumis melo
+     e Pepino | Cucumis sativus
+     e Chuchu | Sechium edule
+     e Bucha | Luffa
+     e Maxixe | Cucumis anguria
+    a Euforbiáceas | Euphorbiaceae | Plantas de seiva leitosa: mandioca, seringueira e mamona. | leaf
+     e Mandioca (aipim) | Manihot esculenta
+     e Seringueira | Hevea brasiliensis
+     e Mamona | Ricinus communis
+     e Bico-de-papagaio | Euphorbia pulcherrima
+     e Coroa-de-cristo | Euphorbia milii
+    a Videiras | Vitaceae | Trepadeiras com gavinhas; a uva vem daqui. | grape
+     e Videira (uva) | Vitis vinifera
+    a Umbelíferas | Apiaceae | Flores em guarda-chuva: cenoura, salsa e coentro. | carrot
+     e Cenoura | Daucus carota
+     e Salsa | Petroselinum crispum
+     e Coentro | Coriandrum sativum
+     e Salsão (aipo) | Apium graveolens
+     e Erva-doce | Foeniculum vulgare
+     e Cicuta | Conium maculatum
+    a Amarantáceas | Amaranthaceae | Beterraba, espinafre, quinoa e amaranto. | leaf
+     e Beterraba | Beta vulgaris
+     e Espinafre | Spinacia oleracea
+     e Quinoa | Chenopodium quinoa
+     e Amaranto | Amaranthus
+    a Plantas carnívoras | Droseraceae e outras | Capturam e digerem insetos para obter nutrientes em solos pobres. | trap
+     e Dioneia | Dionaea muscipula
+     e Drósera | Drosera
+     e Nepentes | Nepenthes
+     e Sarracênia | Sarracenia
+     e Utriculária | Utricularia
+    a Ipês e jacarandás | Bignoniaceae | Árvores de floradas espetaculares. | tree
+     e Ipê | Handroanthus
+     e Jacarandá-mimoso | Jacaranda mimosifolia
+     e Cuieira | Crescentia cujete
+    a Figueiras e amoreiras | Moraceae | Figos, amoras, jacas e a fruta-pão. | tree
+     e Figueira | Ficus carica
+     e Gameleira (mata-pau) | Ficus
+     e Amoreira | Morus
+     e Jaqueira | Artocarpus heterophyllus
+     e Fruta-pão | Artocarpus altilis
+    a Carvalhos e castanheiros | Fagaceae | Grandes árvores de florestas temperadas, com frutos como bolotas e castanhas. | tree
+     e Carvalho | Quercus
+     e Sobreiro (cortiça) | Quercus suber
+     e Castanheiro-europeu | Castanea sativa
+     e Faia | Fagus
+    a Bétulas e avelãs | Betulaceae | Árvores de clima frio, de casca clara. | tree
+    a Nogueiras | Juglandaceae | Árvores que dão nozes. | tree
+     e Nogueira | Juglans regia
+     e Nogueira-pecã | Carya illinoinensis
+    a Castanheira-do-pará e sapucaia | Lecythidaceae | Árvores amazônicas de frutos em forma de ouriço ou pote. | tree
+     e Castanheira-do-pará | Bertholletia excelsa
+     e Sapucaia | Lecythis pisonis
+    a Guaraná, lichia e bordo | Sapindaceae | Inclui o guaraná, a lichia e o bordo da bandeira do Canadá. | leaf
+     e Guaraná | Paullinia cupana
+     e Lichia | Litchi chinensis
+     e Bordo | Acer
+    a Maracujás | Passifloraceae | Trepadeiras de flores complexas. | flower
+     e Maracujá | Passiflora
+    a Mamoeiro | Caricaceae | Árvore frutífera tropical de tronco sem galhos. | palm
+     e Mamão | Carica papaya
+    a Mirtilos e azaleias | Ericaceae | Arbustos de solos ácidos. | flower
+    a Chá e camélias | Theaceae | Arbustos de folhas brilhantes; do chá vêm o chá-verde e o preto. | leaf
+     e Chá | Camellia sinensis
+     e Camélia | Camellia japonica
+    a Oliveiras e jasmins | Oleaceae | Inclui a oliveira, de onde vem o azeite. | tree
+     e Oliveira | Olea europaea
+     e Jasmim | Jasminum
+     e Freixo | Fraxinus
+    a Apocináceas | Apocynaceae | Plantas de seiva leitosa, muitas tóxicas. | flower
+     e Espirradeira | Nerium oleander
+     e Vinca | Catharanthus roseus
+     e Mangabeira | Hancornia speciosa
+    a Macadâmias e proteas | Proteaceae | Plantas do hemisfério sul de flores exóticas. | flower
+    a Salgueiros e choupos | Salicaceae | Árvores de beira de rio. | tree
+    a Plátanos | Platanaceae | Árvores de rua de folhas largas. | tree
+    a Cravos | Caryophyllaceae | Flores ornamentais de pétalas recortadas. | flower
+    a Ranúnculos | Ranunculaceae | Flores silvestres, algumas venenosas. | flower
+    a Papoulas | Papaveraceae | Flores delicadas de pétalas finas. | flower
+    a Lótus | Nelumbonaceae | Planta aquática sagrada da Ásia. | flower
+    a Violetas | Violaceae | Pequenas flores de jardim. | flower
+    a Begônias | Begoniaceae | Plantas ornamentais de sombra. | flower
+    a Gerânios | Geraniaceae | Flores de varanda. | flower
+    a Brinco-de-princesa | Onagraceae | Flores pendentes que atraem beija-flores. | flower
+    a Primavera | Nyctaginaceae | A buganvília, de brácteas coloridas. | flower
+    a Suculentas crassuláceas | Crassulaceae | Folhas grossas que guardam água. | succ
+     e Planta-jade | Crassula ovata
+     e Kalanchoe | Kalanchoe
+     e Echevéria | Echeveria
+    a Trigo-sarraceno e ruibarbo | Polygonaceae | Ervas de sementes triangulares. | leaf
+    a Linho | Linaceae | Planta de fibras e sementes oleosas. | flower
+    a Cânhamo e lúpulo | Cannabaceae | Plantas de fibras; o lúpulo dá o amargor da cerveja. | leaf
+ r Fungos | Fungi | Não fazem fotossíntese: absorvem alimento do ambiente. São mais aparentados aos animais do que às plantas. | mush
+  f Basidiomicetos | Basidiomycota | Fungos que formam esporos em pequenos "pedestais": a maioria dos cogumelos de chapéu. | mush
+   x Cogumelos de chapéu | Agaricomycetes | Os cogumelos clássicos e as orelhas-de-pau. | mush
+    e Champignon | Agaricus bisporus
+    e Shiitake | Lentinula edodes
+    e Shimeji e cogumelo-ostra | Pleurotus
+    e Amanita mata-moscas | Amanita muscaria
+    e Chapéu-da-morte | Amanita phalloides
+    e Porcini | Boletus edulis
+    e Cantarelo | Cantharellus
+    e Orelha-de-pau | Polyporales
+    e Reishi | Ganoderma
+    e Cogumelos alucinógenos | Psilocybe
+    e Bufa-de-lobo | Lycoperdaceae
+    e Estrela-da-terra | Geastrum
+    e Véu-de-noiva | Phallus indusiatus
+    e Cogumelos luminosos | Mycena
+    e Armilária | Armillaria
+    e Orelha-de-judas | Auricularia
+   x Ferrugens | Pucciniomycotina | Fungos parasitas que deixam manchas cor de ferrugem nas folhas. | leaf
+    e Ferrugem-do-café | Hemileia vastatrix
+    e Ferrugem-da-soja | Phakopsora pachyrhizi
+   x Carvões | Ustilaginomycotina | Fungos que transformam espigas e grãos em massa preta. | mold
+    e Carvão-do-milho | Ustilago maydis
+   x Leveduras basidiomicetas | Tremellomycetes | Fungos gelatinosos e leveduras, como o criptococo. | yeast
+    e Criptococo | Cryptococcus
+    e Tremela | Tremella
+  f Ascomicetos | Ascomycota | O maior grupo de fungos: leveduras, bolores, trufas e líquens. | mold
+   x Leveduras | Saccharomycetes | Fungos de uma só célula que fermentam açúcar. | yeast
+    e Levedura do pão e da cerveja | Saccharomyces cerevisiae
+    e Cândida | Candida albicans
+   x Bolores | Eurotiomycetes | Fungos que formam o mofo verde-azulado. | mold
+    e Penicílio | Penicillium
+    e Aspergilo | Aspergillus
+    e Fungos de micose | Trichophyton
+   x Trufas e morchelas | Pezizomycetes | Fungos de corpo em forma de taça, esponja ou tubérculo. | mush
+    e Trufa | Tuber
+    e Morchela | Morchella
+   x Líquens | Lecanoromycetes | Parceria entre um fungo e uma alga ou cianobactéria, que cresce em rochas e troncos. | lichen
+    e Barba-de-pau | Usnea
+    e Líquen-das-renas | Cladonia rangiferina
+   x Fungos de plantas e insetos | Sordariomycetes e afins | Fungos parasitas, como o fungo-zumbi das formigas. | mold
+    e Fungo-zumbi | Ophiocordyceps
+    e Esporão-do-centeio | Claviceps purpurea
+    e Oídios | Erysiphales
+    e Neurospora | Neurospora crassa
+  f Bolores comuns | Mucoromycota | Os bolores pretos que aparecem no pão e nas frutas. | mold
+   e Bolor-do-pão | Rhizopus stolonifer
+   e Mucor | Mucor
+  f Fungos micorrízicos | Glomeromycota | Vivem nas raízes de quase todas as plantas, trocando nutrientes por açúcar. | mold
+  f Zoopagomicetos | Zoopagomycota | Fungos que parasitam insetos, nematoides e outros fungos. | mold
+   e Fungo-das-moscas | Entomophthora muscae
+  f Quitrídios | Chytridiomycota | Fungos aquáticos com esporos que nadam com um flagelo. | chytrid
+   e Quitrídio dos anfíbios | Batrachochytrium dendrobatidis
+  f Blastocladiomicetos | Blastocladiomycota | Fungos aquáticos de esporos com flagelo, parentes dos quitrídios. | chytrid
+  f Fungos do rúmen | Neocallimastigomycota | Vivem no estômago de bois e cabras, ajudando a digerir capim. | chytrid
+  f Criptomicetos | Rozellomycota | Parasitas minúsculos de outros fungos e algas, na base da árvore dos fungos. | chytrid
+  f Microsporídios | Microsporidia | Parasitas de uma célula que vivem dentro de células de animais. | yeast
+ r Protistas | Protista | Grupo informal: reúne todos os eucariontes que não são animais, plantas nem fungos. Quase todos têm uma só célula. | amoeba
+  x Estramenópilas | Stramenopiles | Algas pardas, diatomáceas e oomicetos: células com dois flagelos diferentes. | diatom
+   x Algas pardas | Phaeophyceae | Grandes algas marinhas que formam florestas submarinas. | alga
+    e Kelp (sargaço-gigante) | Macrocystis
+    e Sargaço | Sargassum
+    e Fucus | Fucus
+   x Diatomáceas | Bacillariophyta | Algas de uma célula dentro de uma caixinha de vidro; produzem boa parte do oxigênio do planeta. | diatom
+    e Diatomácea cêntrica | Coscinodiscus
+    e Diatomácea penada | Navicula
+   x Algas douradas | Chrysophyceae | Algas de água doce, de cor dourada. | flag
+   x Oomicetos | Oomycota | Parecem fungos, mas são parentes das algas; causam o míldio e a requeima da batata. | mold
+    e Requeima da batata | Phytophthora infestans
+    e Míldio da videira | Plasmopara viticola
+   x Opalinas | Opalinata | Células cobertas de cílios que vivem no intestino de sapos. | cilia
+  x Alveolados | Alveolata | Ciliados, dinoflagelados e apicomplexos: células com pequenas bolsas sob a membrana. | cilia
+   x Ciliados | Ciliophora | Cobertos de cílios que batem como remos; muitos são predadores. | cilia
+    e Paramécio | Paramecium
+    e Vorticela | Vorticella
+    e Estentor | Stentor
+    e Tetrahymena | Tetrahymena
+    e Balantídio | Balantidium
+   x Dinoflagelados | Dinoflagellata | Algas de plâncton com dois flagelos; algumas causam a maré vermelha ou fazem o mar brilhar. | flag
+    e Maré vermelha | Karenia
+    e Noctiluca | Noctiluca scintillans
+    e Zooxantelas | Symbiodinium
+   x Apicomplexos | Apicomplexa | Parasitas que invadem células de animais, como o da malária. | flag
+    e Plasmódio (malária) | Plasmodium
+    e Toxoplasma | Toxoplasma gondii
+    e Criptosporídio | Cryptosporidium
+    e Babésia | Babesia
+  x Rizários | Rhizaria | Amebas com conchas ou esqueletos delicados, muitas do plâncton. | radio
+   e Foraminíferos | Foraminifera
+   e Radiolários | Radiolaria
+   e Cercozoários | Cercozoa
+   e Hérnia-das-crucíferas | Plasmodiophora brassicae
+  x Discobas | Discoba | Inclui a euglena e os tripanossomos, causadores da doença de Chagas e do sono. | flag
+   e Euglena | Euglena
+   e Tripanossomo (doença de Chagas) | Trypanosoma cruzi
+   e Tripanossomo (doença do sono) | Trypanosoma brucei
+   e Leishmânia | Leishmania
+   e Ameba-comedora-de-cérebro | Naegleria fowleri
+  x Metamonadas | Metamonada | Protistas que vivem sem oxigênio, muitos no intestino de animais. | flag
+   e Giárdia | Giardia
+   e Tricomonas | Trichomonas
+   e Flagelados dos cupins | Trichonympha
+  x Amebozoários | Amoebozoa | Amebas que se movem esticando o corpo; algumas formam bolores limosos. | amoeba
+   e Ameba | Amoeba proteus
+   e Ameba da disenteria | Entamoeba histolytica
+   e Mixomicetos | Myxogastria
+   e Physarum | Physarum polycephalum
+   e Dictiostélio | Dictyostelium
+  x Haptófitas | Haptophyta | Algas do plâncton cobertas de plaquinhas de calcário que formaram rochas como o giz. | diatom
+   e Cocolitoforídeos | Emiliania huxleyi
+  x Criptófitas | Cryptophyta | Algas de uma célula com dois flagelos, comuns em lagos. | flag
+  x Opistocontes unicelulares | Holozoa e Holomycota | Os parentes de uma célula dos animais e dos fungos. | flag
+   e Coanoflagelados | Choanoflagellata
+   e Filastéreos | Filasterea
+   e Ictiosporídeos | Ichthyosporea
+   e Nucleariídeos | Nucleariidae
+  x Linhagens raras | vários grupos | Pequenos grupos de protistas de posição incerta na árvore da vida. | amoeba
+   e Apusomonadas | Apusomonadida
+   e Heliozoários | Centrohelida
+   e Telonemias | Telonemia
+   e Picozoários | Picozoa
+   e Hemimastigófitas | Hemimastigophora
+   e Provoras | Provora
+   e Malawimonadas | Malawimonadida
+   e Ancyromonadas | Ancyromonadida
+x Vírus | Virus | Não têm células e só se multiplicam dentro de outros seres; por isso muitos biólogos não os consideram vivos. Ficam aqui à parte. | virus
+ x Vírus de RNA | Riboviria | Vírus cujo material genético é RNA. Mudam rápido e causam gripe, covid, dengue e muitas outras doenças. | virus
+  a Coronavírus | Coronaviridae | Vírus com uma coroa de espículas; causam desde resfriados até a covid-19. | virus
+   e SARS-CoV-2 (covid-19) | SARS-CoV-2
+   e MERS | MERS-CoV
+   e Coronavírus do resfriado | HCoV
+  a Vírus da gripe | Orthomyxoviridae | Influenza: mudam todo ano e por isso a vacina é atualizada. | virus
+   e Influenza A | Alphainfluenzavirus
+   e Influenza B | Betainfluenzavirus
+  a Flavivírus | Flaviviridae | Muitos são transmitidos por mosquitos. | virus
+   e Dengue | Orthoflavivirus denguei
+   e Zika | Orthoflavivirus zikaense
+   e Febre amarela | Orthoflavivirus flavi
+   e Hepatite C | Hepacivirus
+   e Febre do Nilo Ocidental | Orthoflavivirus nilense
+  a Retrovírus | Retroviridae | Copiam seu RNA em DNA e o inserem no genoma da célula. | virus
+   e HIV | Lentivirus
+   e HTLV | Deltaretrovirus
+  a Hepatite B | Hepadnaviridae | Vírus do fígado que também copiam o material genético ao contrário. | virus
+  a Paramixovírus | Paramyxoviridae | Vírus respiratórios muito contagiosos. | virus
+   e Sarampo | Morbillivirus
+   e Caxumba | Orthorubulavirus
+  a Vírus sincicial respiratório | Pneumoviridae | Causa bronquiolite em bebês. | virus
+  a Raiva | Rhabdoviridae | Vírus em forma de bala, transmitido pela mordida de animais. | virus
+  a Ebola e Marburg | Filoviridae | Vírus filamentosos que causam febres hemorrágicas. | virus
+   e Ebola | Orthoebolavirus
+   e Marburg | Orthomarburgvirus
+  a Picornavírus | Picornaviridae | Vírus pequenos: pólio, hepatite A e a maioria dos resfriados. | virus
+   e Poliomielite | Enterovirus C
+   e Rinovírus (resfriado) | Rhinovirus
+   e Hepatite A | Hepatovirus
+   e Febre aftosa | Aphthovirus
+  a Chikungunya e mayaro | Togaviridae | Transmitidos por mosquitos, causam febre e dores nas articulações. | virus
+  a Rubéola | Matonaviridae | Causa manchas na pele; perigosa na gravidez. | virus
+  a Rotavírus | Sedoreoviridae | Causa diarreia em crianças. | virus
+  a Norovírus | Caliciviridae | Causa surtos de vômito e diarreia. | virus
+  a Hantavírus | Hantaviridae | Transmitido por roedores silvestres. | virus
+  a Oropouche | Peribunyaviridae | Transmitido por maruins na Amazônia. | virus
+  a Arenavírus | Arenaviridae | Febres hemorrágicas como a de Lassa e a brasileira (sabiá). | virus
+  a Vírus de plantas | Virgaviridae e outros | Atacam lavouras e plantas silvestres. | rod
+   e Mosaico-do-tabaco | Tobamovirus
+  a Fagos de RNA | Leviviricetes | Vírus de RNA que infectam bactérias. | phage
+ x Vírus de DNA com cauda | Duplodnaviria | Fagos com cauda e herpesvírus, que empacotam o DNA da mesma maneira. | phage
+  a Bacteriófagos com cauda | Caudoviricetes | Os vírus mais numerosos da Terra: injetam DNA em bactérias com uma cauda. | phage
+   e Fago T4 | Tequatrovirus
+   e Fago lambda | Lambdavirus
+  a Herpesvírus | Orthoherpesviridae | Ficam escondidos no corpo a vida toda e podem voltar. | virus
+   e Herpes simples | Simplexvirus
+   e Catapora (varicela-zóster) | Varicellovirus
+   e Epstein-Barr (mononucleose) | Lymphocryptovirus
+   e Citomegalovírus | Cytomegalovirus
+ x Vírus de DNA gigantes e afins | Varidnaviria | Inclui os poxvírus e os vírus gigantes, maiores do que algumas bactérias. | virus
+  a Poxvírus | Poxviridae | Vírus grandes, como o da varíola, erradicada em 1980. | virus
+   e Varíola (erradicada) | Orthopoxvirus variola
+   e Mpox | Orthopoxvirus monkeypox
+   e Vaccínia | Orthopoxvirus vaccinia
+  a Adenovírus | Adenoviridae | Causam resfriados e conjuntivite; usados em vacinas. | virus
+  a Vírus gigantes | Nucleocytoviricota | Vírus enormes que infectam amebas e algas. | virus
+   e Mimivírus | Mimiviridae
+   e Pandoravírus | Pandoravirus
+   e Pitovírus | Pithovirus
+  a Virófagos | Lavidaviridae | Vírus que parasitam outros vírus gigantes. | virus
+ x Vírus de DNA pequenos | Monodnaviria | Vírus pequenos, muitos com DNA de fita simples. | virus
+  a Papilomavírus | Papillomaviridae | Causam verrugas; alguns tipos de HPV causam câncer. | virus
+   e HPV | Alphapapillomavirus
+  a Poliomavírus | Polyomaviridae | Vírus comuns e geralmente silenciosos. | virus
+  a Parvovírus | Parvoviridae | Muito pequenos; o parvovírus canino é perigoso para filhotes. | virus
+   e Parvovírus canino | Protoparvovirus
+   e Parvovírus B19 | Erythroparvovirus
+  a Circovírus | Circoviridae | Os menores vírus de animais. | virus
+ x Vírus de arqueias | Adnaviria | Vírus filamentosos que infectam arqueias de fontes termais. | rod
+ x Hepatite D | Ribozyviria | Um vírus "incompleto" que só se multiplica junto com o da hepatite B. | virus
+ x Agentes subvirais | não são vírus completos | Ainda mais simples que os vírus. | rod
+  e Viroides | Pospiviroidae
+  e Vírus-satélites | satélites
+  e Príons (proteínas infecciosas) | príons
